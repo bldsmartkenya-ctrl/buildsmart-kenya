@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Hardware Shops &amp; Timber Yards | BuildSmart Kenya</title>
+<meta name="description" content="Send customer sketches on WhatsApp and get branded materials and labour PDF quotes with your hardware shop's name at the top within 15 minutes.">
+<meta name="theme-color" content="#1c1917">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b8470f'/%3E%3Cpath d='M7 24V14l9-6 9 6v10' fill='none' stroke='white' stroke-width='2.2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #1c1917; --clay: #b8470f; --clay-dark: #7a2e07; --line: #e9e2da; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; background: #faf8f5; color: var(--ink); font-family: Inter, system-ui, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 80px; }
+  h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -.02em; text-wrap: balance; }
+  a { color: var(--clay); }
+  a:hover { color: #8f3509; }
+  header nav a:not(.bsk-btn) { position: relative; transition: color .2s; }
+  header nav a:not(.bsk-btn)::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; border-radius: 2px; background: var(--clay); transform: scaleX(0); transition: transform .25s; }
+  header nav a:not(.bsk-btn):hover::after { transform: scaleX(1); }
+  .bsk-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: linear-gradient(180deg, #c24d14, #a83f0c); color: #fff !important; font-weight: 600; font-size: 16px; border: 0; border-radius: 12px; text-decoration: none; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 4px 0 var(--clay-dark), 0 14px 22px -10px rgba(122,46,7,.6); transition: transform .12s, filter .2s; }
+  .bsk-btn:hover { filter: brightness(1.07); transform: translateY(-2px); }
+  .bsk-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--clay-dark); }
+  .card { background: linear-gradient(165deg, #fff 55%, #fbf7f3); border: 1px solid var(--line); border-radius: 20px; padding: 28px; box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(28,25,23,.06), 0 8px 16px -6px rgba(28,25,23,.10), 0 24px 48px -20px rgba(28,25,23,.18); min-width: 0; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #f2a679; }
+  .bsk-wa-float { box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 4px 0 #0b4723, 0 18px 30px -8px rgba(0,0,0,.45); }
+
+  @media (max-width: 760px) {
+    header > div { padding: 10px 16px !important; gap: 8px !important; }
+    header nav { flex-wrap: nowrap !important; width: 100%; overflow-x: auto; gap: 18px !important; padding: 2px 0 6px; scrollbar-width: none; white-space: nowrap; -webkit-overflow-scrolling: touch; }
+    header nav::-webkit-scrollbar { display: none; }
+    header nav .bsk-btn { order: -1; flex: none; padding: 8px 14px !important; min-height: 38px !important; font-size: 14px !important; }
+    section[id] { scroll-margin-top: 116px; }
+    .bsk-hero { padding: 44px 18px 52px !important; }
+    section { padding-top: 48px !important; padding-bottom: 48px !important; }
+    [style*="flex: 1 1 520px"], [style*="flex: 1 1 320px"], [style*="flex: 1 1 300px"] { flex-basis: 100% !important; max-width: 100% !important; }
+    .bsk-wa-float { bottom: 16px !important; right: 14px !important; padding: 10px 16px !important; font-size: 13.5px !important; }
+    footer > div:last-child { padding-bottom: 76px !important; }
+  }
+</style>
+</head>
+<body>
+
+<header style="position: sticky; top: 0; z-index: 50; background: rgba(250,248,245,.92); backdrop-filter: blur(12px); border-bottom: 1px solid #e7e1d9">
+  <div style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+    <a href="./index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1c1917; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 21px">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#b8470f"></rect><path d="M7 24V14l9-6 9 6v10" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path><path d="M13 24v-6h6v6" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"></path></svg>
+      BuildSmart Kenya
+    </a>
+    <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; font-weight: 500">
+      <a href="./index.html" style="color: #1c1917; text-decoration: none">Homeowner quotes</a>
+      <a href="./contractors.html" style="color: #1c1917; text-decoration: none">For contractors</a>
+      <a href="#plans" style="color: #1c1917; text-decoration: none">Shop pricing</a>
+      <a class="bsk-btn" href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20run%20a%20hardware%20shop%20and%20would%20like%20to%20claim%20my%20first%20free%20branded%20quote." target="_blank" style="min-height: 42px; padding: 0 18px">Try 1st quote free</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="bsk-hero" style="background: radial-gradient(900px 520px at 85% 15%, rgba(184,71,15,.36), transparent 65%), #171412; color: #faf8f5; padding: 72px 24px 80px">
+    <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+      <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+        <span class="pill">For Hardware Shops &amp; Timber Yards · Kenya</span>
+        <h1 style="margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08">Never lose a counter sale when a customer brings a sketch.</h1>
+        <p style="margin: 0; font-size: clamp(17px, 2vw, 19px); color: #d6cfc6; max-width: 620px">When a customer walks in and asks how much mabati, timber, cement, or cabro they need, your attendant sends the photo to us on WhatsApp. We return a clean PDF quote with <strong>your shop's name and prices</strong> at the top—usually within 15 minutes.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 6px">
+          <a class="bsk-btn" href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20run%20a%20hardware%20shop%20and%20would%20like%20to%20send%20a%20test%20sketch." target="_blank">Send a test sketch on WhatsApp</a>
+          <a href="./sample-quote.html" target="_blank" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; color: #faf8f5; font-weight: 500; text-underline-offset: 4px">See sample quote layout →</a>
+        </div>
+      </div>
+
+      <div style="flex: 1 1 320px; min-width: 0; background: #26211e; border: 1px solid #44403c; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <span class="pill">How it works at your counter</span>
+        <div style="display: flex; flex-direction: column; gap: 12px; color: #e7e1d9; font-size: 15px">
+          <div><strong style="color: #fff">1. Snap &amp; send:</strong> Your attendant WhatsApps the customer's fundi list or rough sketch to <strong>0740 692 214</strong>.</div>
+          <div><strong style="color: #fff">2. Branded with your prices:</strong> We calculate quantities and apply your shop's price list.</div>
+          <div><strong style="color: #fff">3. Close the sale fast:</strong> Within ~15 minutes, you print or forward a PDF carrying <strong>your shop's name &amp; phone number</strong>.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING PLANS -->
+  <section id="plans" style="padding: 76px 24px">
+    <div style="max-width: 1120px; margin: 0 auto">
+      <p style="margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--clay)">Simple Shop Pricing</p>
+      <h2 style="margin: 0 0 12px; font-size: 36px; line-height: 1.15">Start with one free branded quote.</h2>
+      <p style="margin: 0 0 36px; color: #57534e; font-size: 17px; max-width: 640px">Test our turnaround speed on a real customer inquiry before paying anything.</p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 24px">
+        <!-- FREE TRIAL -->
+        <div class="card" style="flex: 1 1 300px; border: 2px solid var(--clay); background: #fffaf6; display: flex; flex-direction: column; gap: 14px">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--clay)">Free Trial · KSh 0</span>
+          <h3 style="margin: 0; font-size: 24px">First Branded Quote Free</h3>
+          <p style="margin: 0; color: #57534e; font-size: 15px">Send us one customer sketch on WhatsApp and receive a full materials &amp; labour PDF carrying your shop's name and rates at zero cost.</p>
+          <ul style="margin: 0; padding-left: 18px; color: #57534e; font-size: 14px; display: flex; flex-direction: column; gap: 6px">
+            <li>Your hardware shop name &amp; contact at the top</li>
+            <li>Priced using your exact counter rates</li>
+            <li>Delivered on WhatsApp within 15–30 minutes</li>
+          </ul>
+          <a class="bsk-btn" href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20want%20to%20claim%20my%20first%20free%20branded%20hardware%20shop%20quote." target="_blank" style="margin-top: auto">Claim free quote →</a>
+        </div>
+
+        <!-- COUNTER DESK -->
+        <div class="card" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--clay)">Counter Desk · From KSh 350 / quote or KSh 2,500 / mo</span>
+          <h3 style="margin: 0; font-size: 24px">Counter Quoting Desk</h3>
+          <p style="margin: 0; color: #57534e; font-size: 15px">Pay-per-quote or monthly WhatsApp quoting support for hardware shops and timber yards—your attendants send sketches anytime during business hours.</p>
+          <ul style="margin: 0; padding-left: 18px; color: #57534e; font-size: 14px; display: flex; flex-direction: column; gap: 6px">
+            <li>Priority ~15-minute PDF turnaround (Mon–Sat)</li>
+            <li>Covers roofing, timber, cement, cabro &amp; paint</li>
+            <li>No software to install—works over WhatsApp</li>
+          </ul>
+          <a href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20tell%20me%20more%20about%20the%20Counter%20Quoting%20Desk%20for%20our%20shop." target="_blank" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border: 2px solid #1c1917; border-radius: 12px; color: #1c1917; font-weight: 600; text-decoration: none">Ask about shop plans →</a>
+        </div>
+
+        <!-- CUSTOM WHITE-LABEL SYSTEM -->
+        <div class="card" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--clay)">Custom Setup · One-Off Quote</span>
+          <h3 style="margin: 0; font-size: 24px">Your Own Quoting System</h3>
+          <p style="margin: 0; color: #57534e; font-size: 15px">Want walk-in or WhatsApp customers to generate instant quotes carrying your own logo, shop colours, and live hardware price list?</p>
+          <ul style="margin: 0; padding-left: 18px; color: #57534e; font-size: 14px; display: flex; flex-direction: column; gap: 6px">
+            <li>Dedicated calculator page for your business</li>
+            <li>Automated PDF quotes sent straight to customers</li>
+            <li>Customised to your stock items &amp; delivery zones</li>
+          </ul>
+          <a href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20would%20like%20a%20quote%20for%20a%20custom%20white-label%20quoting%20system%20for%20my%20shop." target="_blank" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border: 2px solid #1c1917; border-radius: 12px; color: #1c1917; font-weight: 600; text-decoration: none">Book a free demo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section style="background: #b8470f; color: #fff; padding: 64px 24px">
+    <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+        <h2 style="margin: 0; font-size: 32px; line-height: 1.15">Ready to test it on a real customer inquiry?</h2>
+        <p style="margin: 0; font-size: 17px; color: #fde9d9">Send us a sketch or fundi list on WhatsApp right now and get your first branded shop PDF free.</p>
+      </div>
+      <a href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20here%20is%20a%20test%20sketch%20for%20our%20hardware%20shop." target="_blank" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; background: #fff; color: #8f3509; font-weight: 700; font-size: 16px; border-radius: 12px; text-decoration: none">WhatsApp 0740 692 214</a>
+    </div>
+  </section>
+</main>
+
+<footer style="background: #1c1917; color: #d6cfc6">
+  <div style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 28px; display: flex; flex-wrap: wrap; gap: 40px; font-size: 15px">
+    <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 10px">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #faf8f5; font-size: 21px">BuildSmart Kenya</span>
+      <p style="margin: 0; max-width: 340px">Fast, branded counter quoting and materials take-offs for Kenyan hardware shops and timber yards.</p>
+    </div>
+    <div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 12px">
+      <span style="font-weight: 600; color: #faf8f5">Explore</span>
+      <a href="./index.html" style="color: #d6cfc6">Homeowner quotes</a>
+      <a href="./contractors.html" style="color: #d6cfc6">For contractors</a>
+      <a href="./index.html#services" style="color: #d6cfc6">Manual take-offs</a>
+      <a href="./index.html#faq" style="color: #d6cfc6">FAQ</a>
+    </div>
+    <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 10px">
+      <span style="font-weight: 600; color: #faf8f5">Contact</span>
+      <a href="tel:+254740692214" style="color: #f2a679">+254 740 692 214</a>
+      <a href="https://wa.me/254740692214" target="_blank" style="color: #f2a679">WhatsApp</a>
+      <a href="mailto:bldsmartkenya@gmail.com" style="color: #f2a679">bldsmartkenya@gmail.com</a>
+    </div>
+  </div>
+  <div style="max-width: 1120px; margin: 0 auto; padding: 18px 24px 28px; border-top: 1px solid #44403c; font-size: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+    <span>© 2026 BuildSmart Kenya. All rights reserved.</span>
+    <span>Quotes are planning estimates based on your supplied counter price list.</span>
+  </div>
+</footer>
+
+<a class="bsk-wa-float" aria-label="Chat on WhatsApp" href="https://wa.me/254740692214" target="_blank" style="position: fixed; bottom: 24px; right: 20px; z-index: 999; display: inline-flex; align-items: center; gap: 8px; background: #15803d; color: #fff; font-weight: 600; font-size: 14px; padding: 12px 18px; border-radius: 999px; text-decoration: none">
+  Chat on WhatsApp
+</a>
+
+</body>
+</html>

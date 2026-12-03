@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BuildSmart Kenya — Architectural Brand & Letterhead Generator</title>
+<style>
+  * { box-sizing: border-box; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  body { margin: 0; padding: 24px; background: #09111e; color: #f8fafc; display: flex; flex-direction: column; align-items: center; }
+  .wrap { width: 100%; max-width: 980px; background: #131f33; border: 1px solid #283852; border-radius: 16px; padding: 26px; box-shadow: 0 24px 48px rgba(0,0,0,0.5); }
+  h1 { margin: 0 0 6px; font-size: 22px; color: #eab308; letter-spacing: 0.4px; }
+  p.sub { margin: 0 0 20px; font-size: 14px; color: #94a3b8; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 18px; }
+  label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: #cbd5e1; margin-bottom: 6px; }
+  input, select { width: 100%; padding: 11px 13px; border-radius: 8px; border: 1px solid #3b4d6b; background: #0b1424; color: #fff; font-size: 14px; outline: none; }
+  input:focus, select:focus { border-color: #eab308; }
+  .preview-box { background: #070d17; padding: 22px; border-radius: 12px; border: 1px dashed #3b4d6b; text-align: center; margin-bottom: 18px; overflow-x: auto; }
+  canvas { max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 12px 32px rgba(0,0,0,0.6); }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  button { flex: 1; min-width: 210px; padding: 14px 20px; border: none; border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer; transition: 0.15s; }
+  .btn-gold { background: linear-gradient(135deg, #d97706, #b45309); color: #fff; }
+  .btn-gold:hover { filter: brightness(1.1); }
+  .btn-navy { background: #26354d; color: #f8fafc; border: 1px solid #3b4d6b; }
+  .btn-navy:hover { background: #334663; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <h1>Navy &amp; Gold Architectural Logo &amp; Letterhead Generator</h1>
+  <p class="sub">Generate an instant custom monogram emblem, WhatsApp teaser banner, or full branded quote letterhead mockup for any shop.</p>
+
+  <div class="grid">
+    <div>
+      <label>Shop / Company Name</label>
+      <input id="shopName" type="text" value="MARANATHA HARDWARE & TIMBER" oninput="render()">
+    </div>
+    <div>
+      <label>Tagline / Specialty</label>
+      <input id="tagline" type="text" value="ROOFING • CEMENT • STRUCTURAL STEEL" oninput="render()">
+    </div>
+    <div>
+      <label>Location &amp; Contact</label>
+      <input id="contact" type="text" value="KIAMBU ROAD • TEL: 0740 692 214" oninput="render()">
+    </div>
+    <div>
+      <label>Emblem Icon Style</label>
+      <select id="emblemStyle" onchange="render()">
+        <option value="chevron">Architectural Gold Chevron (Modern)</option>
+        <option value="monogram">Initial Monogram Circle Crest</option>
+        <option value="roof">Double Gable &amp; Pillars Crest</option>
+      </select>
+    </div>
+    <div>
+      <label>Output Format</label>
+      <select id="layoutMode" onchange="render()">
+        <option value="letterhead">Full Branded Quote Letterhead (WhatsApp Hook)</option>
+        <option value="banner_dark">Navy &amp; Gold Header Banner</option>
+        <option value="banner_light">Clean White PDF Top Header</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="preview-box">
+    <canvas id="logoCanvas" width="1200" height="760"></canvas>
+  </div>
+
+  <div class="actions">
+    <button class="btn-gold" onclick="downloadPNG()">⬇ Download Branded Mockup PNG</button>
+    <button class="btn-navy" onclick="copyWhatsAppPitch()">📋 Copy WhatsApp Teaser Message</button>
+  </div>
+</div>
+
+<script>
+function getInitials(name) {
+  var clean = name.replace(/[^a-zA-Z0-9\s]/g, '').trim();
+  if (!clean) return 'BK';
+  var parts = clean.split(/\s+/);
+  if (parts.length === 1) return parts.shift().substring(0, 2).toUpperCase();
+  var first = parts.shift().charAt(0);
+  var second = parts.shift().charAt(0);
+  return (first + second).toUpperCase();
+}
+
+function drawEmblem(ctx, cx, cy, scale, style, name) {
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.scale(scale, scale);
+
+  var gold = '#D4AF37';
+  var goldLight = '#F3E5AB';
+  var navy = '#0B192C';
+
+  ctx.beginPath();
+  ctx.arc(0, 0, 74, 0, Math.PI * 2);
+  ctx.fillStyle = navy;
+  ctx.fill();
+  ctx.lineWidth = 4;
+  ctx.strokeStyle = gold;
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.arc(0, 0, 65, 0, Math.PI * 2);
+  ctx.lineWidth = 1.2;
+  ctx.strokeStyle = 'rgba(212, 175, 55, 0.45)';
+  ctx.stroke();
+
+  if (style === 'chevron') {
+    ctx.strokeStyle = gold;
+    ctx.lineWidth = 8;
+    ctx.lineCap = 'butt';
+    var offsets = [-22, -4, 14];
+    for (var i = 0; i < offsets.length; i++) {
+      var offsetY = offsets.slice(i, i + 1).pop();
+      var w = 36 - i * 4;
+      ctx.beginPath();
+      ctx.moveTo(-w, offsetY - 12);
+      ctx.lineTo(0, offsetY + 14);
+      ctx.lineTo(w, offsetY - 12);
+      ctx.stroke();
+    }
+  } else if (style === 'monogram') {
+    var initials = getInitials(name);
+    ctx.fillStyle = goldLight;
+    ctx.font = '800 54px Georgia, "Times New Roman", serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(initials, 0, 4);
+  } else {
+    ctx.strokeStyle = gold;
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(-40, 2);
+    ctx.lineTo(0, -34);
+    ctx.lineTo(40, 2);
+    ctx.stroke();
+
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(-20, 10, 7, 24);
+    ctx.fillRect(-3.5, 10, 7, 24);
+    ctx.fillRect(13, 10, 7, 24);
+    ctx.fillStyle = gold;
+    ctx.fillRect(-28, 36, 56, 4);
+  }
+
+  ctx.restore();
+}
+
+function render() {
+  var canvas = document.getElementById('logoCanvas');
+  var ctx = canvas.getContext('2d');
+  var name = (document.getElementById('shopName').value || 'YOUR SHOP NAME').trim().toUpperCase();
+  var tag = (document.getElementById('tagline').value || '').trim().toUpperCase();
+  var contact = (document.getElementById('contact').value || '').trim().toUpperCase();
+  var style = document.getElementById('emblemStyle').value;
+  var mode = document.getElementById('layoutMode').value;
+
+  var navy = '#0B192C';
+  var navyDeep = '#07101D';
+  var gold = '#D4AF37';
+
+  if (mode === 'letterhead') {
+    canvas.width = 1200;
+    canvas.height = 760;
+
+    ctx.fillStyle = navyDeep;
+    ctx.fillRect(0, 0, 1200, 760);
+
+    ctx.strokeStyle = 'rgba(212, 175, 55, 0.14)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(0, 180); ctx.lineTo(420, 0);
+    ctx.moveTo(780, 760); ctx.lineTo(1200, 520);
+    ctx.stroke();
+
+    ctx.fillStyle = gold;
+    ctx.font = '700 15px "Segoe UI", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('COMPLIMENTARY BRAND IDENTITY & QUOTATION SYSTEM PREVIEW', 600, 42);
+
+    // LEFT CARD
+    ctx.fillStyle = navy;
+    ctx.fillRect(70, 75, 430, 610);
+    ctx.strokeStyle = gold;
+    ctx.lineWidth = 3;
+    ctx.strokeRect(70, 75, 430, 610);
+
+    drawEmblem(ctx, 285, 255, 1.35, style, name);
+
+    ctx.textAlign = 'center';
+    var fs = 30;
+    ctx.font = '800 ' + fs + 'px Georgia, serif';
+    while (ctx.measureText(name).width > 370 && fs > 18) {
+      fs -= 1;
+      ctx.font = '800 ' + fs + 'px Georgia, serif';
+    }
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillText(name, 285, 405);
+
+    ctx.fillStyle = gold;
+    ctx.fillRect(215, 425, 140, 3);
+
+    ctx.fillStyle = '#CBD5E1';
+    ctx.font = '600 13px "Segoe UI", Arial, sans-serif';
+    ctx.fillText(tag, 285, 460, 370);
+
+    ctx.fillStyle = gold;
+    ctx.font = '700 13px "Segoe UI", Arial, sans-serif';
+    ctx.fillText(contact, 285, 635, 370);
+
+    // RIGHT CARD
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(540, 75, 590, 610);
+
+    ctx.fillStyle = navy;
+    ctx.fillRect(540, 75, 590, 125);
+    ctx.fillStyle = gold;
+    ctx.fillRect(540, 196, 590, 5);
+
+    drawEmblem(ctx, 615, 136, 0.58, style, name);
+
+    ctx.textAlign = 'left';
+    var hfs = 24;
+    ctx.font = '800 ' + hfs + 'px Georgia, serif';
+    while (ctx.measureText(name).width > 430 && hfs > 15) {
+      hfs -= 1;
+      ctx.font = '800 ' + hfs + 'px Georgia, serif';
+    }
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillText(name, 675, 132);
+
+    ctx.fillStyle = gold;
+    ctx.font = '600 12px "Segoe UI", Arial, sans-serif';
+    ctx.fillText(tag, 675, 158, 430);
+
+    ctx.fillStyle = navy;
+    ctx.font = '700 16px "Segoe UI", Arial, sans-serif';
+    ctx.fillText('OFFICIAL MATERIALS & LABOUR QUOTATION', 575, 240);
+
+    ctx.fillStyle = '#64748B';
+    ctx.font = '600 12px "Segoe UI", Arial, sans-serif';
+    ctx.fillText('QUOTE NO: BS-2026-001   •   PREPARED FOR: VALUED CLIENT', 575, 264);
+
+    ctx.fillStyle = '#F1F5F9';
+    ctx.fillRect(575, 286, 520, 32);
+    ctx.fillStyle = navy;
+    ctx.font = '700 12px "Segoe UI", Arial, sans-serif';
+    ctx.fillText('ITEM DESCRIPTION', 588, 306);
+    ctx.fillText('QTY', 880, 306);
+    ctx.fillText('ESTIMATED KSh', 975, 306);
+
+    var rows = [
+      { item: 'Mabati Sheets (28G Box Profile)', qty: '48 pcs', price: 'Ready in PDF' },
+      { item: 'Treated Cypress Timber (4x2 & 3x2)', qty: '210 m', price: 'Ready in PDF' },
+      { item: 'Ridge Caps, Screws & Washers', qty: 'Complete', price: 'Ready in PDF' },
+      { item: 'Fundi Framing & Installation Labour', qty: '120 m²', price: 'Ready in PDF' }
+    ];
+    for (var j = 0; j < rows.length; j++) {
+      var r = rows.slice(j, j + 1).pop();
+      var y = 345 + j * 42;
+      ctx.fillStyle = '#334155';
+      ctx.font = '500 13px "Segoe UI", Arial, sans-serif';
+      ctx.fillText(r.item, 588, y);
+      ctx.fillText(r.qty, 880, y);
+      ctx.fillStyle = '#B45309';
+      ctx.font = '700 13px "Segoe UI", Arial, sans-serif';
+      ctx.fillText(r.price, 975, y);
+
+      ctx.strokeStyle = '#E2E8F0';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(575, y + 14);

@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuildSmart Kenya | Instant Construction Quotes</title>
+<meta name="description" content="Get a detailed materials and labour PDF quote for roofing, foundations, cabro paving, septic tanks and house painting anywhere in Kenya.">
+<meta name="theme-color" content="#1c1917">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BuildSmart Kenya | Instant Construction Quotes">
+<meta property="og:description" content="Get a detailed materials and labour PDF quote for roofing, foundations, cabro paving, septic tanks and house painting anywhere in Kenya.">
+<meta property="og:url" content="https://bldsmartkenya.netlify.app/">
+<meta property="og:image" content="https://bldsmartkenya.netlify.app/og-image.jpg">
+<meta property="og:image:secure_url" content="https://bldsmartkenya.netlify.app/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1424">
+<meta property="og:image:height" content="752">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bldsmartkenya.netlify.app/og-image.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b8470f'/%3E%3Cpath d='M7 24V14l9-6 9 6v10' fill='none' stroke='white' stroke-width='2.2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#faf8f5}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:76px}
+a{color:#b8470f}a:hover{color:#8f3509}
+a:focus-visible,summary:focus-visible{outline:3px solid #1c1917;outline-offset:3px}
+.bsk-card{box-shadow:0 6px 0  #1c1917,0 16px 24px rgba(28,25,23,.08);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.bsk-card:hover{transform:perspective(900px) rotateX(4deg) translateY(-6px);box-shadow:0 10px 0 #d6cfc6,0 28px 36px rgba(28,25,23,.18);border-color:#b8470f}
+.bsk-btn{box-shadow:0 4px 0 #7a2e07;transition:transform .12s ease,box-shadow .12s ease,background .12s ease}
+.bsk-btn:hover{background:#a33d0b;color:#fff;transform:translateY(-1px);box-shadow:0 5px 0 #7a2e07}
+.bsk-btn:active{transform:translateY(4px);box-shadow:0 0 0 #7a2e07}
+.bsk-tilt,.bsk-layer{transition:transform .5s ease}
+.bsk-tilt{transform:rotateY(-14deg) rotateX(7deg) rotateZ(1deg)}
+.bsk-layer1{transform:rotateY(-14deg) rotateX(7deg) rotateZ(1deg) translate3d(16px,14px,-30px)}
+.bsk-layer2{transform:rotateY(-14deg) rotateX(7deg) rotateZ(1deg) translate3d(32px,28px,-60px)}
+.bsk-stage:hover .bsk-tilt{transform:rotateY(-5deg) rotateX(2deg)}
+.bsk-stage:hover .bsk-layer1{transform:rotateY(-5deg) rotateX(2deg) translate3d(10px,10px,-30px)}
+.bsk-stage:hover .bsk-layer2{transform:rotateY(-5deg) rotateX(2deg) translate3d(20px,20px,-60px)}
+@media (prefers-reduced-motion: reduce){.bsk-tilt,.bsk-layer,.bsk-card,.bsk-btn{transition:none}.bsk-card:hover{transform:none}}
+.bsk-ghost:hover{background:#1c1917;color:#fff}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] summary .bsk-plus{transform:rotate(45deg)}
+.bsk-plus{transition:transform .15s ease}
+.bsk-field{display:block;width:100%;box-sizing:border-box;min-height:48px;padding:10px 14px;border:2px solid #d6cfc6;border-radius:10px;background:#fff;color:#1c1917;font:inherit;font-size:16px}
+.bsk-field:focus-visible{outline:3px solid #1c1917;outline-offset:2px;border-color:#b8470f}
+.bsk-li{padding:10px 18px;background:#fff;border:2px solid  #1c1917;border-radius:999px;font-weight:600}
+</style>
+
+<style id="bsk-modern">
+/* BuildSmart modern 3D layer. Delete this whole block to return to the old look. */
+:root{--ink:#1c1917;--clay:#b8470f;--clay-dark:#7a2e07;--line:#e9e2da;
+ --depth:inset 0 1px 0 #fff,0 1px 2px rgba(28,25,23,.06),0 8px 16px -6px rgba(28,25,23,.10),0 24px 48px -20px rgba(28,25,23,.22);
+ --depth-up:inset 0 1px 0 #fff,0 2px 4px rgba(28,25,23,.06),0 18px 28px -10px rgba(28,25,23,.14),0 44px 64px -24px rgba(122,46,7,.34)}
+body{font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{text-wrap:balance;letter-spacing:-.022em}
+header{background:rgba(250,248,245,.86)!important;backdrop-filter:blur(16px) saturate(160%)!important;-webkit-backdrop-filter:blur(16px) saturate(160%);box-shadow:0 10px 30px -18px rgba(28,25,23,.35)}
+header nav a:not(.bsk-btn){position:relative;transition:color .2s}
+header nav a:not(.bsk-btn)::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;border-radius:2px;background:var(--clay);transform:scaleX(0);transition:transform .25s}
+header nav a:not(.bsk-btn):hover::after,header nav a:not(.bsk-btn):focus-visible::after{transform:scaleX(1)}
+
+/* Hero: blueprint grid with warm light */
+main>section:first-of-type{position:relative;isolation:isolate;background:radial-gradient(900px 520px at 82% 18%,rgba(184,71,15,.38),transparent 65%),radial-gradient(700px 500px at 0% 100%,rgba(242,166,121,.12),transparent 70%),#171412!important}
+main>section:first-of-type::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(250,248,245,.065) 1px,transparent 1px),linear-gradient(90deg,rgba(250,248,245,.065) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);mask-image:linear-gradient(180deg,#000 30%,transparent)}
+main h1{text-shadow:0 2px 0 rgba(0,0,0,.35),0 18px 40px rgba(0,0,0,.45)}
+.bsk-tilt{border:1px solid rgba(255,255,255,.7);box-shadow:0 2px 0 #d9d0c5,0 4px 0 #cfc5b9,0 40px 70px -10px rgba(0,0,0,.65),0 0 80px -20px rgba(242,166,121,.35)!important}
+
+/* Section surfaces */
+section[style*="background: #f1ece5"]{background:linear-gradient(180deg,#f4efe9,#ece5dd)!important}
+#shops{background:radial-gradient(800px 480px at 90% 0%,rgba(184,71,15,.30),transparent 65%),#1c1917!important}
+
+/* Raised cards */
+.bsk-card,div[style*="background: #fff"][style*="border-radius"]{background:linear-gradient(165deg,#fff 55%,#fbf7f3)!important;border:1px solid var(--line)!important;border-radius:20px!important;box-shadow:var(--depth)!important}
+div[style*="background: #fff"][style*="border-radius"]{transition:transform .3s,box-shadow .3s}
+.bsk-card{position:relative;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .25s!important}
+.bsk-card::before{content:"";position:absolute;left:24px;right:24px;top:-1px;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--clay),#f2a679);opacity:.35;transition:opacity .25s}
+.bsk-card>svg{box-sizing:content-box;padding:12px;border-radius:16px;background:linear-gradient(145deg,#fff7f1,#f6e4d6);box-shadow:inset 0 1px 0 #fff,0 4px 0 #e3cbb9,0 12px 18px -8px rgba(122,46,7,.35);align-self:flex-start;transition:transform .35s}
+@media (hover:hover){
+ .bsk-card:hover,.bsk-card:focus-visible{transform:perspective(1100px) rotateX(5deg) rotateY(-3deg) translateY(-10px)!important;box-shadow:var(--depth-up)!important;border-color:rgba(184,71,15,.55)!important}
+ .bsk-card:hover::before{opacity:1}
+ .bsk-card:hover>svg{transform:translateY(-4px) scale(1.04)}
+ div[style*="background: #fff"][style*="border-radius"]:hover{transform:translateY(-4px);box-shadow:var(--depth-up)!important}
+}
+
+/* Price preview */
+#preview div[style*="background: #1c1917"]{position:relative;background:radial-gradient(420px 240px at 100% 0%,rgba(184,71,15,.45),transparent 70%),linear-gradient(160deg,#2b2421,#171412)!important;border:1px solid rgba(255,255,255,.1);border-radius:22px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 5px 0 #0c0a09,0 40px 60px -24px rgba(28,25,23,.6)!important}
+#bsk-range{font-variant-numeric:tabular-nums;text-shadow:0 3px 0 rgba(0,0,0,.4);overflow-wrap:anywhere}
+
+/* Form fields */
+.bsk-field{border:1px solid #d6cfc6!important;border-radius:12px!important;box-shadow:inset 0 2px 4px rgba(28,25,23,.07),0 1px 0 #fff;transition:border-color .2s,box-shadow .2s}
+.bsk-field:focus{border-color:var(--clay)!important;box-shadow:0 0 0 4px rgba(184,71,15,.16)}
+
+/* 3D buttons */
+.bsk-btn,a[href*="paystack.shop"],button[type="submit"]{border-radius:12px!important;border:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 0 var(--clay-dark),0 14px 22px -10px rgba(122,46,7,.6)!important;transition:transform .12s,box-shadow .12s,filter .2s!important}
+.bsk-btn,button[type="submit"]{background:linear-gradient(180deg,#c24d14,#a83f0c)!important}
+a[href*="paystack.shop"]{background:linear-gradient(180deg,#17833f,#126c34)!important;color:#fff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 0 #0b4723,0 14px 22px -10px rgba(11,71,35,.65)!important}
+.bsk-btn:hover,a[href*="paystack.shop"]:hover,button[type="submit"]:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.bsk-btn:active,a[href*="paystack.shop"]:active,button[type="submit"]:active{transform:translateY(3px);box-shadow:0 1px 0 var(--clay-dark)!important}
+
+/* Pills, FAQ, floating WhatsApp */
+.bsk-li{border:1px solid var(--line)!important;box-shadow:0 3px 0 #ddd4ca,0 10px 16px -10px rgba(28,25,23,.3)}
+details{border-radius:16px!important;box-shadow:var(--depth);transition:box-shadow .25s}
+details[open]{box-shadow:var(--depth-up)}
+a[aria-label="Chat on WhatsApp"]{box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 0 var(--clay-dark),0 18px 30px -8px rgba(0,0,0,.45)!important}
+
+/* Phones: compact header, one-line swipeable menu */
+@media (max-width:760px){
+ header>div{padding:10px 16px!important;gap:6px!important}
+ header nav{flex-wrap:nowrap!important;width:100%;overflow-x:auto;gap:20px!important;padding:2px 0 8px;scrollbar-width:none;white-space:nowrap}
+ header nav::-webkit-scrollbar{display:none}
+ header nav .bsk-btn{order:-1;flex:none;padding:8px 14px!important}
+ section[id]{scroll-margin-top:124px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important}
+ .bsk-card:hover,.bsk-btn:hover,div[style*="background: #fff"]:hover{transform:none!important}
+}
+ </style>
+ <style id="bsk-photo-bg">
+  html, body {
+    background: #171412 !important;
+    color: #faf8f5 !important;
+  }
+  main, footer, body > div:not(#bsk-bg-stage) {
+    position: relative;
+    z-index: 1;
+    background: transparent !important;
+  }
+  section {
+    background: transparent !important;
+  }
+    section h2, section h3, section p, section li {
+    color: #faf8f5;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+  }
+  .bsk-card h3, .bsk-card p, .bsk-card li,
+  div[style*="background: #fff"][style*="border-radius"] h2,
+  div[style*="background: #fff"][style*="border-radius"] h3,
+  div[style*="background: #fff"][style*="border-radius"] p,
+  div[style*="background: #fff"][style*="border-radius"] li,
+  div[style*="background: #fff"][style*="border-radius"] label,
+  details summary, details p {
+    color: #1c1917 !important;
+    text-shadow: none !important;
+  }
+
+ .bsk-li {
+    color: #1c1917 !important;
+  }
+   #bsk-bg-stage {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-color: #0f1b2d;
+    background-image: linear-gradient(rgba(10, 18, 32, 0.15), rgba(10, 18, 32, 0.25)), url('./buildsmart-new-01-low-angle-crane.jpg');
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+  }
+  header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 50 !important;
+    background-color: #0f1b2d !important;
+    background-image: linear-gradient(rgba(10, 18, 32, 0.55), rgba(10, 18, 32, 0.72)), url('./buildsmart-new-05-steel-workers.jpg') !important;
+    background-size: cover !important;
+    background-position: right center !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16) !important;
+  }
+  header a:not(.bsk-btn) {
+    color: #faf8f5 !important;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85) !important;
+  }
+      div[style*="background: #f1ece5"], section[style*="background: #f1ece5"] {
+    background: rgba(15, 27, 45, 0.72) !important;
+    backdrop-filter: blur(8px) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+    color: #ffffff !important;
+  }
+  div[style*="background: #f1ece5"] span,
+  div[style*="background: #f1ece5"] div,
+  section[style*="background: #f1ece5"] h2,
+  section[style*="background: #f1ece5"] p {
+    color: #ffffff !important;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85) !important;
+  }
+  /* Make the trust strip row directly after the hero frosted glass & bright white */
+  section + div, section + section:first-of-type {
+    background: rgba(15, 27, 45, 0.72) !important;
+    backdrop-filter: blur(8px) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+  }
+  section + div span, section + div div {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+  }  /* Force dark crisp text inside ALL white cards (with or without spaces in inline style) */
+  [style*="background:#fff"], [style*="background: #fff"],
+  [style*="background:#faf8f5"], [style*="background: #faf8f5"] {
+    background: rgba(255, 255, 255, 0.96) !important;
+    color: #1c1917 !important;
+  }
+  [style*="background:#fff"] *, [style*="background: #fff"] *,
+  [style*="background:#faf8f5"] *, [style*="background: #faf8f5"] * {
+    color: #1c1917 !important;
+    text-shadow: none !important;
+  }
+  /* Keep coloured badges/buttons inside white cards crisp white */
+  [style*="background:#fff"] [style*="background:#b8470f"],
+  [style*="background: #fff"] [style*="background: #b8470f"],
+  [style*="background:#fff"] [style*="background:#1c1917"],
+  [style*="background: #fff"] [style*="background: #1c1917"],
+  [style*="background:#fff"] .bsk-btn,
+  [style*="background: #fff"] .bsk-btn {
+    color: #ffffff !important;
+  } /* Force dark crisp text & zero shadow inside all FAQ & Privacy <details> boxes */
+  details, details summary, details p, details div, details li, details span, details strong, details a {
+    color: #1c1917 !important;
+    text-shadow: none !important;
+  }
+  details a {
+    color: #b8470f !important;
+  }.bsk-card p, .bsk-card li, .bsk-card span { color: #1c1917 !important; text-shadow: none !important; }
+</style>
+
+</head>
+<body>
+<div id="bsk-bg-stage" aria-hidden="true"></div>
+
+<div style="font-family: Inter, system-ui, sans-serif; color: #1c1917; line-height: 1.55">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 50; background: rgba(250,248,245,.95); backdrop-filter: blur(8px); border-bottom: 1px solid  #1c1917">
+<div style="max-width: 1120px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1c1917; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#b8470f"></rect><path d="M7 24V14l9-6 9 6v10" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path><path d="M13 24v-6h6v6" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"></path></svg>
+BuildSmart Kenya
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 500">
+<a href="#quotes" style="color: #1c1917; text-decoration: none; padding: 10px 0">Get a quote</a>
+<a href="#how" style="color: #1c1917; text-decoration: none; padding: 10px 0">How it works</a>
+<a href="#services" style="color: #1c1917; text-decoration: none; padding: 10px 0">Services</a>
+<a href="./contractors.html" style="color: #1c1917; text-decoration: none; padding: 10px 0">For contractors</a>
+<a href="./shops.html" style="color: #1c1917; text-decoration: none; padding: 10px 0">For shops</a>
+<a href="#faq" style="color: #1c1917; text-decoration: none; padding: 10px 0">FAQ</a>
+<a class="bsk-btn" href="https://wa.me/254740692214" style="color: #fff; background: #b8470f; text-decoration: none; border-radius: 10px; padding: 12px 20px; font-weight: 600">WhatsApp us</a>
+</nav>
+</div>
+</header>
+<div id="bsk-quoted" style="display: none; background: #15803d; color: #fff; padding: 14px 24px; text-align: center; font-weight: 600; font-size: 16px;">
+  Request received. Your PDF will be emailed to you within 2 minutes. If you don't see it, check Spam or WhatsApp us on 0740 692 214.
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section style="background: radial-gradient(ellipse at 80% 20%, #3a2a22 0%, #1c1917 60%); color: #faf8f5; overflow: hidden">
+<div style="max-width: 1120px; margin: 0 auto; padding: 80px 24px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #f2a679">Instant construction quotes · Kenya</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 4.6vw, 56px); line-height: 1.08; letter-spacing: -0.01em; max-width: 820px">Know what your build will cost before you call a fundi.</h1>
+<p style="margin: 0; font-size: 20px; max-width: 640px; color: #d6cfc6">Pick your project, answer a few questions, and get a detailed materials and labour quote as a PDF in about 60 seconds.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px">
+<a class="bsk-btn" href="#quotes" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; background: #b8470f; color: #fff; font-weight: 600; font-size: 17px; border-radius: 10px; text-decoration: none">Choose your project</a>
+<a href="#how" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 12px; color: #faf8f5; font-weight: 500; font-size: 17px; text-decoration: underline; text-underline-offset: 4px">See how it works</a>
+</div>
+</div>
+
+<div class="bsk-stage" style="flex: 1 1 340px; max-width: 460px; position: relative; perspective: 1400px; padding: 10px 24px 130px 0">
+<div class="bsk-layer bsk-layer2" style="position: absolute; top: 10px; right: 24px; bottom: 130px; left: 0; background: #7a2e07; border-radius: 18px; z-index: 0"></div>
+<div class="bsk-layer bsk-layer1" style="position: absolute; top: 10px; right: 24px; bottom: 130px; left: 0; background: #b8470f; border-radius: 18px; z-index: 1"></div>
+<div class="bsk-tilt" style="position: relative; z-index: 2; background: #faf8f5; color: #1c1917; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 30px 60px rgba(0,0,0,.45)">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px">Sample Roofing Quote</span>
+<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; background: #fde9d9; border-radius: 999px; color: #b8470f">Sample · 120 m²</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #b8470f">Materials (Sample Quantities)</div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid  #1c1917"><span>Mabati sheets, gauge 28 (3.0 m)</span><span style="font-weight: 600">54 sheets</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid  #1c1917"><span>Treated cypress timber (4×2 &amp; 3×2)</span><span style="font-weight: 600">277 m</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid  #1c1917"><span>Roofing screws &amp; washers</span><span style="font-weight: 600">12 kg</span></div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #b8470f; padding-top: 4px">Labour</div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid  #1c1917"><span>Fundi roofing &amp; framing</span><span style="font-weight: 600">KES 42,000</span></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: #1c1917; color: #faf8f5; border-radius: 10px; font-weight: 600"><span>Sample total (120 m²)</span><span style="color: #f2a679">KES 253,210</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; color:  #1c1917">
+<span>Illustrative sample only.</span>
+<a href="./sample-quote.html" target="_blank" style="font-weight: 700; color: #b8470f; text-decoration: none">Open full sample →</a>
+</div>
+<svg width="190" height="174" viewBox="0 0 240 220" fill="none" aria-hidden="true" style="position: absolute; right: 30px; bottom: 0; z-index: 3; filter: drop-shadow(0 16px 18px rgba(0,0,0,.45))">
+<ellipse cx="120" cy="205" rx="105" ry="14" fill="#000" opacity=".35"/>
+<polygon points="40,100 120,140 120,200 40,160" fill=" #1c1917"/>
+<polygon points="120,140 200,100 200,160 120,200" fill="#c9c0b5"/>
+<polygon points="120,140 200,100 160,80" fill="#c9c0b5"/>
+<polygon points="40,100 120,140 160,80 80,40" fill="#b8470f"/>
+<polygon points="80,40 160,80 200,100 120,60" fill="#7a2e07"/>
+<polygon points="40,100 80,40 82,44 44,103" fill="#f2a679"/>
+<polygon points="140,190 160,180 160,150 140,160" fill="#5c2208"/>
+<polygon points="58,126 88,141 88,161 58,146" fill="#f2a679"/>
+<polygon points="175,141 190,134 190,148 175,155" fill="#f2a679"/>
+</svg>
+</div>
+
+</div>
+</section>
+
+<!-- TRUST STRIP -->
+<section aria-label="Why BuildSmart" style="background: #fff; border-bottom: 1px solid  #1c1917">
+<div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 20px 40px; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 12px; font-weight: 600"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Free homeowner quotes</div>
+<div style="display: flex; align-items: center; gap: 12px; font-weight: 600"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg>Materials and labour PDF</div>
+<div style="display: flex; align-items: center; gap: 12px; font-weight: 600"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Serving all of Kenya</div>
+<div style="display: flex; align-items: center; gap: 12px; font-weight: 600"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Support on WhatsApp</div>
+</div>
+</section>
+</section>
+<!-- 15 SECOND VIDEO WALKTHROUGH -->
+<section id="video-tour" style="padding: 56px 0 0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 36px; background: #fff; border: 2px solid  #1c1917; border-radius: 20px; padding-top: 32px; padding-bottom: 32px">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #b8470f">24-Second Overview</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; line-height: 1.15">See how BuildSmart Kenya works in 15 seconds.</h2>
+<p style="margin: 0; color:  #1c1917; font-size: 16px">Watch how homeowners, diaspora builders, and hardware shops generate itemized KSh material and labour PDF estimates across all 7 construction trades.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px">
+<a class="bsk-btn" href="#quotes" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: #b8470f; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Pick your project ↓</a>
+<a href="https://wa.me/254740692214" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border: 2px solid #1c1917; color: #1c1917; font-weight: 600; border-radius: 10px; text-decoration: none">WhatsApp 0740 692 214</a>
+</div>
+</div>
+<div style="flex: 0 1 280px; margin: 0 auto">
+<video autoplay muted loop controls playsinline preload="auto" style="width: 100%; max-width: 280px; aspect-ratio: 9 / 16; border-radius: 16px; background: #1c1917; box-shadow: 0 18px 36px rgba(28,25,23,.22); display: block">
+  <source src="./demo.mp4">
+  Your browser does not support video playback.
+</video>
+</div>
+</div>
+</section>
+
+<!-- 10-SECOND ROUGH ESTIMATE PREVIEW -->
+<section id="preview" style="background: #f1ece5; border-bottom: 1px solid  #1c1917; padding: 64px 0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #b8470f">10-Second Ballpark Preview</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; line-height: 1.15">Check a rough KSh estimate first.</h2>
+<p style="margin: 0; color:  #1c1917">Pick any of our 7 trades for a quick baseline range (Nairobi/Kiambu reference rates)—then open the full form to enter your exact specs and get a free itemized estimate PDF.</p>
+<div style="display: flex; flex-direction: column; gap: 6px; margin-top: 6px">
+<label for="bsk-trade" style="font-weight: 600; font-size: 14px">1. Choose Construction Trade</label>
+<select id="bsk-trade" class="bsk-field" onchange="bskQuick()">
+<option value="roof">01. Roofing (Mabati, Timber, Nails &amp; Ridges)</option>
+<option value="foundation">02. Foundation (Cement, Ballast, Sand &amp; Rebar)</option>
+<option value="cabro">03. Cabro Paving (60mm/80mm Blocks, Dust &amp; Kerbs)</option>
+<option value="septic">04. Septic Tank &amp; Soak Pit (Stones, Cement &amp; Pipes)</option>
+<option value="paint">05. House Painting (Primer, Undercoat &amp; Emulsion)</option>
+<option value="openings">06. Window &amp; Door Openings (Frames, Glass &amp; Fitting)</option>
+<option value="house">07. Full House Construction (Basic to Standard Finish)</option>
+</select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="bsk-area" id="bsk-area-lbl" style="font-weight: 600; font-size: 14px">2. Enter Roof Area (Square Meters - m²)</label>
+<input id="bsk-area" class="bsk-field" type="number" value="120" min="1" oninput="bskQuick()">
+</div>
+</div>
+<div style="flex: 1 1 380px; background: #1c1917; color: #faf8f5; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 20px 40px rgba(28,25,23,.18)">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #f2a679">Rough Estimate Range (Baseline Rates)</span>
+<div id="bsk-range" style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #fff">KSh 235,000 – 285,000</div>
+<div style="font-size: 12.5px; color: #a8a29e">*Indicative guide only (±10% around Nairobi/Kiambu reference rates). Exact totals depend on your specs, finish level, and local hardware prices.</div>
+<div id="bsk-items" style="font-size: 15px; color: #d6cfc6; line-height: 1.65; border-top: 1px solid #44403c; padding-top: 12px"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px">
+<a id="bsk-form-go" class="bsk-btn" href="#quotes" style="flex: 1; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; padding: 0 18px; background: #b8470f; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Get free estimate PDF →</a>
+<a href="https://paystack.shop/pay/hqopc4i7va" target="_blank" style="flex: 1; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; padding: 0 18px; background: #16a34a; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Single-trade check (KSh 350)</a>
+</div>
+</div>
+</div>
+<!-- QUOTE TYPES -->
+<section id="quotes" style="padding: 88px 0 72px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">What are you building?</h2>
+<p style="margin: 0; font-size: 18px; color:  #1c1917">Choose a project type. Each one opens a short form and ends with a PDF quote split into materials and labour.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<a class="bsk-card" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSfxycQ9D9sPaJWYb5LJM5d6Cnt1nvhnvn0zgGDub-zEHZ4p9w/viewform" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px; text-decoration: none; color: #1c1917">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12 12 4l9 8"></path><path d="M5 11v9h14v-9"></path><path d="M9 20v-5h6v5"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Roofing</h3>
+<p style="margin: 0; color:  #1c1917">Mabati, timber and labour for a new roof or a re-roof.</p>
+<ul style="margin: 0; padding-left: 20px; color:  #1c1917; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Box profile, corrugated &amp; stone-coated tiles</li>
+<li>28G &amp; 30G gauge options + wastage</li>
+<li>Instant KSh PDF estimate emailed</li>
+</ul>
+<span style="margin-top: auto; font-weight: 600; color: #b8470f">Get roofing quote →</span>
+</a>
+
+<a class="bsk-card" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScIavAug6-xkl3C0q-yPnHEaFeW61mca5tEG6S-xd73Nf-Z-A/viewform" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px; text-decoration: none; color: #1c1917">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="14" width="18" height="6" rx="1"></rect><path d="M3 14h18M8 14v6M13 14v6M5.5 10h7M10 6h7M12 10h7"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Foundation &amp; substructure</h3>
+<p style="margin: 0; color:  #1c1917">Cement, ballast, sand, steel and block counts for the base of your build.</p>
+<ul style="margin: 0; padding-left: 20px; color:  #1c1917; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Cement bags, ballast &amp; river sand (tonnes)</li>
+<li>D10/D12 rebar &amp; binding wire</li>
+<li>Anti-termite &amp; damp-proof membrane</li>
+</ul>
+<span style="margin-top: auto; font-weight: 600; color: #b8470f">Get foundation quote →</span>
+</a>
+
+<a class="bsk-card" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScnhGYKF6sHxccNfF5_2INs-RCFmYi0fPmXRea8aWtD3HS-Yg/viewform"
+ style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px; text-decoration: none; color: #1c1917">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 9 6h6l6 12z"></path><path d="M6 12h12M4.5 15h15M9 6l-1.5 6M15 6l1.5 6"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Cabro paving &amp; driveways</h3>
+<p style="margin: 0; color:  #1c1917">Cabro blocks, bedding sand, edging and labour for your compound.</p>
+<ul style="margin: 0; padding-left: 20px; color:  #1c1917; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>60mm &amp; 80mm heavy-duty cabro blocks</li>
+<li>Quarry dust, hardcore &amp; sand tonnage</li>
+<li>Kerbstone linear meter count</li>
+</ul>
+<span style="margin-top: auto; font-weight: 600; color: #b8470f">Get paving quote →</span>
+</a>
+
+<a class="bsk-card" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScU2pGIzjJM6MRultnHy1RpU-Qv7s3bUovm7CsmDKQRQxnqiQ/viewform"
+ style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px; text-decoration: none; color: #1c1917">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="12" rx="2"></rect><path d="M4 9h16M9 15v4M15 15v4M6 21h12"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Septic tank &amp; soak pit</h3>
+<p style="margin: 0; color:  #1c1917">Estimate sizing, excavation and materials for on-site sewage.</p>
+<ul style="margin: 0; padding-left: 20px; color:  #1c1917; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>1-bedroom to 5-bedroom household sizing</li>
+<li>Quarry stones, waterproof cement &amp; BRC mesh</li>
+<li>Manhole covers &amp; PVC inlet/outlet pipes</li>
+</ul>
+<span style="margin-top: auto; font-weight: 600; color: #b8470f">Get septic estimate →</span>
+</a>
+
+<a class="bsk-card" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSdnMkgxUuhRRCFdb1wJ0pXe59nEaueZTyxmB5OPgN4KX783ew/viewform"
+ style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px; text-decoration: none; color: #1c1917">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="14" height="6" rx="1.5"></rect><path d="M18 6h2v6h-9v3"></path><rect x="9" y="15" width="4" height="6" rx="1"></rect></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">House painting</h3>
+<p style="margin: 0; color:  #1c1917">Paint litres, primer, tools and labour for inside and outside walls.</p>
+<ul style="margin: 0; padding-left: 20px; color:  #1c1917; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Interior &amp; exterior wall area calculation</li>
+<li>2-coat &amp; 3-coat coverage rates</li>
+<li>Primer, undercoat &amp; finish breakdown</li>
+</ul>
+<span style="margin-top: auto; font-weight: 600; color: #b8470f">Get painting quote →</span>
+</a>
+
+<a class="bsk-card" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScBKCuHSfIzso8WAd38ffcwLEI7W-eoyKWWwBzeT_j9_O0b2A/viewform"
+ style= "flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px; text-decoration: none; color: #1c1917">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9h8v12M13 13h6v8M8 13h2M8 17h2"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">House construction</h3>
+<p style="margin: 0; color:  #1c1917">A preliminary budget estimate for your house, based on floor area and finish level.</p>
+<ul style="margin: 0; padding-left: 20px; color:  #1c1917; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Substructure, walling, ring beam &amp; roof</li>
+<li>Plastering, flooring, doors &amp; windows</li>
+<li>Ideal for diaspora &amp; phased personal budgeting</li>
+</ul>
+<span style="margin-top: auto; font-weight: 600; color: #b8470f">Get house estimate →</span>
+</a>
+
+<a class="bsk-card" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScsHm9v0u84e_qlqCnvXzOs6POO92pXsBvRHbK37Hg27Q4hUw/viewform"
+  style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px; text-decoration: none; color: #1c1917">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"></rect><path d="M12 3v18M4 12h16"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Windows &amp; doors</h3>
+<p style="margin: 0; color:  #1c1917">Itemized opening schedule pricing for steel, aluminum or UPVC windows, security doors and patio sliders.</p>
+<ul style="margin: 0; padding-left: 20px; color:  #1c1917; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Standard, large &amp; bathroom vent windows</li>
+<li>Exterior security, interior &amp; sliding patio doors</li>
+<li>Optional burglar grilles, sundries &amp; installation</li>
+</ul>
+<span style="margin-top: auto; font-weight: 600; color: #b8470f">Get openings quote →</span>
+</a><div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #faf8f5; border: 2px dashed #d6cfc6; border-radius: 18px">
+  <div style="width: 44px; height: 44px; border-radius: 12px; background: #fde9d9; color: #b8470f; display: flex; align-items: center; justify-content: center; font-size: 20px">💬</div>
+  <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #1c1917">Something else?</h3>
+  <p style="margin: 0; color:  #1c1917; font-size: 15px; line-height: 1.55">Tell us about your project on WhatsApp, or ask about white-label quotes for your own business.</p>
+  <a href="https://wa.me/254740692214" target="_blank" style="margin-top: auto; font-weight: 700; color: #b8470f; text-decoration: none">Chat on WhatsApp →</a>
+</div></div></div>
+</section>
+<!-- HOW IT WORKS -->
+<section id="how" style="background: #f1ece5; padding: 80px 0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">Three steps to a quote you can plan around</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 48px; height: 48px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px" aria-hidden="true">1</div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Pick your project</h3>
+<p style="margin: 0; color:  #1c1917">Choose Roofing, foundation, paving, septic tank, painting, windows &amp; doors, or a full house
+from the options above.</p>
+</div>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 48px; height: 48px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px" aria-hidden="true">2</div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Answer a few questions</h3>
+<p style="margin: 0; color:  #1c1917">Enter your measurements and preferences. If you are unsure of a figure, give your best estimate.</p>
+</div>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 48px; height: 48px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px" aria-hidden="true">3</div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Get your PDF quote</h3>
+<p style="margin: 0; color:  #1c1917">Receive an itemised list of materials and labour you can share with your fundi or supplier.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WHAT'S IN QUOTE + NOTE -->
+<section style="padding: 80px 0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">What your quote includes</h2>
+<p style="margin: 0; font-size: 18px; color:  #1c1917">Built for homeowners, landlords and small contractors who want a clear starting number.</p>
+</div>
+<ul style="flex: 1 1 420px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px">
+<li style="display: flex; gap: 14px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="m5 12 5 5 9-10"></path></svg><span>A line-by-line materials list with quantities</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="m5 12 5 5 9-10"></path></svg><span>Labour costs shown separately from materials</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="m5 12 5 5 9-10"></path></svg><span>A total you can use to plan your budget</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="m5 12 5 5 9-10"></path></svg><span>A PDF you can print, save or send on WhatsApp</span></li>
+</ul>
+</div>
+<div style="max-width: 1120px; margin: 40px auto 0; padding: 0 24px">
+<p style="margin: 0; padding: 20px 24px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px; font-size: 15px; color: #1c1917 !important; text-shadow: none !important">are estimates to help you plan. Final prices depend on your supplier, location and site conditions, so confirm with your fundi or hardware before buying.</p>
+</div>
+</section>
+
+<!-- SERVICES + LIVE M-PESA CHECKOUT -->
+<section id="services" style="padding: 88px 0 72px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #b8470f">Manual Plan Take-offs &amp; Estimate Reviews (M-Pesa)</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">Have a floor plan or sketch? Let us count your materials.</h2>
+<p style="margin: 0; font-size: 18px; color:  #1c1917">Our automated trade calculators above are free. If you have architectural drawings or want a manual check before ordering materials, book a take-off below via M-Pesa.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #b8470f">Single Trade • KSh 350</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Single Trade Hardware List</h3>
+<p style="margin: 0; color:  #1c1917">We review your measurements and wastage allowances for one trade (Roofing, Foundation, Cabro, Septic, Painting, or Openings) and send an updated PDF schedule on WhatsApp/email.</p>
+<a href="https://paystack.shop/pay/hqopc4i7va" target="_blank" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: #16a34a; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Pay KSh 350 via M-Pesa →</a>
+</div>
+
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid #b8470f; border-radius: 16px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #b8470f">Drawing Take-off • KSh 750</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Floor Plan Shopping List</h3>
+<p style="margin: 0; color:  #1c1917">Send your floor plan PDF or clear dimensioned sketch on WhatsApp. We measure walls, slabs, roof area &amp; openings and prepare an itemized material list for hardware shopping.</p>
+<a href="https://paystack.shop/pay/6j4gat54-m" target="_blank" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: #16a34a; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Pay KSh 750 via M-Pesa →</a>
+</div>
+
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #b8470f">Full House • KSh 1,000</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Full House Material &amp; Labour Budget</h3>
+<p style="margin: 0; color:  #1c1917">Stage-by-stage material and labour cost breakdown from substructure to finishes—designed for personal budgeting, diaspora tracking, and phased hardware purchasing.</p>
+<a href="https://paystack.shop/pay/1-a7radhbd" target="_blank" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: #16a34a; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Pay KSh 1,000 via M-Pesa →</a>
+</div></div></div>
+
+</section>
+<div style="background: #f1ece5; border: 1px solid #d6cfc6; border-radius: 14px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; color: #1c1917">
+  <p style="margin: 0; font-weight: 700; color: #b8470f">After-Payment Instructions &amp; Service Terms</p>
+  <p style="margin: 0"><strong>1. What to do after paying:</strong> After paying, WhatsApp your payment reference and drawings or measurements to <strong>0740 692 214</strong> (or email <strong>bldsmartkenya@gmail.com</strong>).</p>
+  <p style="margin: 0"><strong>2. What you get &amp; delivery time:</strong> You receive an itemized PDF material and labour schedule for budgeting and hardware shopping. Turnaround starts once both payment and clear measurements/drawings are received—typically <strong>within 24 hours</strong> for single-trade checks and <strong>24–48 hours</strong> for floor plan take-offs (Mon–Sat).</p>
+  <p style="margin: 0"><strong>3. Missing details &amp; corrections:</strong> If your sketch is unclear or missing dimensions, we will message you on WhatsApp before starting; turnaround pauses until details are confirmed. Includes <strong>1 free revision</strong> within 7 days for minor dimension updates.</p>
+  <p style="margin: 0"><strong>4. Cancellations &amp; refunds:</strong> Full refund if you cancel before we start preparing your schedule. Once take-off work has begun or the PDF has been delivered, fees are non-refundable (except where we are unable to complete the scope due to unclear drawings, in which case a full refund applies).</p>
+  <p style="margin: 0; font-size: 13px; color:  #1c1917"><strong>Professional Scope (Cap 525 / BORAQS):</strong> BuildSmart Kenya provides preliminary material take-offs and cost estimates for private budgeting and hardware ordering only. We are not a registered Quantity Surveying firm under the Architects and Quantity Surveyors Act (Cap 525), and our schedules are not stamped Bills of Quantities (BOQs) for statutory approvals, bank valuations, or formal tender submissions. Have a registered QS verify documents required for formal contracts or financing.</p>
+</div>
+
+
+<!-- DIASPORA STRIP -->
+<section id="diaspora" style="background: #f1ece5; padding: 80px 0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">Building back home from abroad?</h2>
+<p style="margin: 0; font-size: 18px; color:  #1c1917">Most people send money in stages. We check the materials for each stage before you send the next payment.</p>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 16px">
+<li style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">1</span><span style="font-weight: 600">Foundation</span></li>
+<li style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">2</span><span style="font-weight: 600">Walling</span></li>
+<li style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">3</span><span style="font-weight: 600">Ring beam</span></li>
+<li style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">4</span><span style="font-weight: 600">Roofing</span></li>
+<li style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">5</span><span style="font-weight: 600">Septic &amp; cabro</span></li>
+<li style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">6</span><span style="font-weight: 600">Finishes</span></li>
+</ol>
+<div>
+<a class="bsk-btn" href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20am%20building%20in%20Kenya%20from%20abroad%20and%20would%20like%20stage-by-stage%20verification." style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; background: #b8470f; color: #fff; font-weight: 600; font-size: 17px; border-radius: 10px; text-decoration: none">Talk to us on WhatsApp</a>
+</div>
+</div>
+</section>
+
+<!-- FOR CONTRACTORS -->
+<section id="contractors" style="padding: 88px 0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 48px">
+
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">Too many tenders and not enough hours? Send us the drawings.</h2>
+<p style="margin: 0; font-size: 18px; color:  #1c1917">We read your architectural and structural drawings and return a quantity take-off and materials schedule as a PDF. You can price your internal costings from it or send the material schedule straight to your hardware supplier.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">What we take off</h3><ul style="margin: 0; padding-left: 20px; color:  #1c1917; display: flex; flex-direction: column; gap: 6px"><li>Excavation, foundations and ground slabs</li><li>Concrete, reinforcement and formwork</li><li>Blocks, stone, mortar and plaster</li><li>Roof timber, trusses and mabati</li><li>Plumbing, drainage and electrical points</li><li>Floor finishes, ceilings, doors and windows</li></ul></div>
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Who it is for</h3><ul style="margin: 0; padding-left: 20px; color:  #1c1917; display: flex; flex-direction: column; gap: 6px"><li>Building contractors and fundis</li><li>QS and architectural firms</li><li>Developers of rentals and apartments</li><li>Hardware shops quoting at the counter</li><li>Kenyans building from abroad</li></ul></div>
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">When it helps</h3><ul style="margin: 0; padding-left: 20px; color:  #1c1917; display: flex; flex-direction: column; gap: 6px"><li>Several tenders close in the same week</li><li>Your estimator is already stretched</li><li>You need quantities before you can price</li><li>The drawings were revised and need a re-check</li><li>You are bidding in a county far from base</li></ul></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Trades we cover</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px"><li class="bsk-li">Foundations &amp; concrete</li><li class="bsk-li">Masonry &amp; walling</li><li class="bsk-li">Roofing</li><li class="bsk-li">Plumbing &amp; drainage</li><li class="bsk-li">Electrical points</li><li class="bsk-li">Finishes &amp; painting</li><li class="bsk-li">Paving &amp; sitework</li><li class="bsk-li">Steel &amp; metalwork</li></ul>
+<p style="margin: 0; color:  #1c1917; max-width: 760px">Residential, commercial and industrial: maisonettes, bungalows, rental blocks, extensions, shops, schools, warehouses and compound works. Send one trade or the whole building.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">How remote take-off works</h3>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 16px">
+<li style="flex: 1 1 190px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">1</span><span style="font-weight: 600">Send your drawings</span><span style="font-size: 15px; color:  #1c1917">PDFs or clear photos on WhatsApp or email.</span></li>
+<li style="flex: 1 1 190px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">2</span><span style="font-weight: 600">Tell us the scope</span><span style="font-size: 15px; color:  #1c1917">Which trades, floors or blocks you need covered.</span></li>
+<li style="flex: 1 1 190px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">3</span><span style="font-weight: 600">We review and confirm</span><span style="font-size: 15px; color:  #1c1917">We check the set and agree the deliverables and turnaround.</span></li>
+<li style="flex: 1 1 190px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">4</span><span style="font-weight: 600">We take off quantities</span><span style="font-size: 15px; color:  #1c1917">Measured from the drawings and listed line by line.</span></li>
+<li style="flex: 1 1 190px; display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #fff; border: 1px solid  #1c1917; border-radius: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #b8470f; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700" aria-hidden="true">5</span><span style="font-weight: 600">Pricing, if you want it</span><span style="font-size: 15px; color:  #1c1917">Add labour and materials costs, using your supplier prices or ours.</span></li>
+</ol>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Request a take-off</h3>
+<p style="margin: 0; color:  #1c1917">Fill in the form and WhatsApp opens with your details ready to send. Attach your drawings in the chat.</p>
+<p style="margin: 0; color:  #1c1917">Useful to include: architectural, structural, plumbing and electrical drawings, the BQ or specification if you have one, and your deadline.</p>
+<p style="margin: 0; font-size: 14px; color:  #1c1917">Your drawings and bid details are used only to prepare your quote. Prefer email? Send them to <a href="mailto:bldsmartkenya@gmail.com?subject=Take-off%20request">bldsmartkenya@gmail.com</a>.</p>
+</div>
+<form id="bsk-lead" style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="bsk-name" style="font-weight: 600">Your name</label><input class="bsk-field" id="bsk-name" type="text" autocomplete="name" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="bsk-phone" style="font-weight: 600">Phone or WhatsApp number</label><input class="bsk-field" id="bsk-phone" type="tel" autocomplete="tel" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="bsk-type" style="font-weight: 600">Project type</label><select class="bsk-field" id="bsk-type" required><option value="">Choose one</option><option>Residential</option><option>Commercial</option><option>Industrial or warehouse</option><option>Not sure yet</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="bsk-scope" style="font-weight: 600">What do you need estimated?</label><textarea class="bsk-field" id="bsk-scope" rows="3" maxlength="300" placeholder="Example: roofing and walling for a 4-bedroom maisonette, tender closes Friday" required></textarea></div>
+<button class="bsk-btn" type="submit" style="min-height: 52px; padding: 0 28px; background: #b8470f; color: #fff; font: inherit; font-weight: 600; font-size: 17px; border: 0; border-radius: 10px; cursor: pointer">Send on WhatsApp</button>
+</form>
+</div>
+
+</div>
+</section>
+
+<!-- FOR SHOPS -->
+<section id="shops" style="background: #1c1917; color: #faf8f5; padding: 88px 0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #f2a679">For hardware shops and contractors</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">Never lose a sale at the counter again.</h2>
+<p style="margin: 0; font-size: 18px; color: #d6cfc6">When a customer brings a sketch and asks how much cement, ballast or mabati they need, your attendant sends it to us on WhatsApp. We send back a PDF quote with your shop's name at the top, usually within 15 minutes.</p>
+<div style="padding-top: 8px">
+<a class="bsk-btn" href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20run%20a%20hardware%20shop%20or%20construction%20business%20and%20would%20like%20a%20free%20demo." style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; background: #b8470f; color: #fff; font-weight: 600; font-size: 17px; border-radius: 10px; text-decoration: none">Book a free demo on WhatsApp</a>
+</div>
+</div>
+
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 16px">
+<div style="padding: 24px; border: 1px solid #f2a679; background: rgba(242,166,121,.08); border-radius: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #f2a679">Free Trial · KSh 0</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px">First Branded Quote Free</h3>
+<p style="margin: 0; color: #d6cfc6">Send us one customer sketch on WhatsApp and get a full materials &amp; labour PDF carrying your shop's name and rates at zero cost.</p>
+</div>
+<div style="padding: 24px; border: 1px solid #44403c; border-radius: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #f2a679">Counter Desk · From KSh 350-1000</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px">Counter Quoting Desk</h3>
+<p style="margin: 0; color: #d6cfc6">Ongoing WhatsApp quoting support for hardware shops and timber yards—your attendant sends customer sketches and we return branded PDF quotes within 15 minutes.</p>
+</div>
+<div style="padding: 24px; border: 1px solid #44403c; border-radius: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #f2a679">Custom Setup · One-Off Quote</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px">Your Own Quoting System</h3>
+<p style="margin: 0; color: #d6cfc6">Want customers to generate instant online quotes under your own brand and price list? We configure a dedicated calculator for your shop.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CUSTOM + SUPPLIER -->
+<section style="padding: 80px 0 40px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 24px">
+
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Custom trade quotes</h2>
+<p style="margin: 0; color:  #1c1917">Need a quote for something that is not in the list above? We can price:</p>
+<ul style="margin: 0; padding-left: 20px; color: #1c1917; display: flex; flex-direction: column; gap: 4px">
+<li>Perimeter boundary walls (stone, razor wire or electric fence)</li>
+<li>Borehole and elevated steel water tank towers</li>
+<li>Biodigester installations</li>
+</ul>
+<a class="bsk-btn" href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20would%20like%20a%20custom%20quote%20for%3A%20" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: #b8470f; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Request a custom quote</a>
+</div>
+
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #fff; border: 2px solid  #1c1917; border-radius: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Need a supplier or fundi?</h2>
+<p style="margin: 0; color:  #1c1917">Once you have your quote, we can point you to a vetted hardware or timber yard, or a roofer, mason, cabro installer or plumber near you.</p>
+<p style="margin: 0; font-size: 14px; color:  #1c1917">We may earn a referral fee from suppliers or fundis we recommend. We only share your details with them if you say yes.</p>
+<a class="bsk-btn" href="https://wa.me/254740692214?text=Hello%20BuildSmart%20Kenya%2C%20I%20need%20a%20vetted%20supplier%20or%20fundi.%20I%20agree%20to%20you%20sharing%20my%20details%20with%20them.%20Project%20and%20location%3A%20" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: #b8470f; color: #fff; font-weight: 600; border-radius: 10px; text-decoration: none">Ask for a recommendation</a>
+</div>
+
+</div>
+</section>
+
+<!-- AREAS -->
+<section style="padding: 40px 0 80px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Areas we serve</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px">
+<li style="padding: 10px 18px; background: #b8470f; color: #fff; border-radius: 999px; font-weight: 600">Whole of Kenya</li>
+<li style="padding: 10px 18px; background: #1c1917; color: #faf8f5; border-radius: 999px; font-weight: 500">Diaspora clients worldwide</li>
+</ul>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background: #f1ece5; padding: 80px 0">
+<div style="max-width: 820px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; line-height: 1.15">Common questions</h2>
+<div style="display: flex; flex-direction: column; gap: 12px">
+
+<details style="background: #fff; border: 1px solid  #1c1917; border-radius: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; min-height: 24px; font-weight: 600; font-size: 17px; color: #1c1917 !important; text-shadow: none !important">How long does a quote take?
+<svg class="bsk-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0; padding: 0 24px 22px; color: #1c1917 !important; text-shadow: none !important">About 10 minutes once you have your measurements ready. You fill in the form and your PDF quote follows.</p>
+</details>
+
+<details style="background: #fff; border: 1px solid  #1c1917; border-radius: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; min-height: 24px; font-weight: 600; font-size: 17px; color: #1c1917 !important; text-shadow: none !important">Is the quote free?
+<svg class="bsk-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0; padding: 0 24px 22px; color: #1c1917 !important; text-shadow: none !important">Homeowner self-serve estimates are 100% free. Manual measurement checks and hardware shopping lists start from KSh 350, while custom shop-branded packages for contractors and hardware stores start from KSh 1,000 via M-Pesa (your first branded quote is free).</p>
+</details>
+
+<details style="background: #fff; border: 1px solid  #1c1917; border-radius: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; min-height: 24px; font-weight: 600; font-size: 17px; color: #1c1917 !important; text-shadow: none !important">How accurate are the prices?
+<svg class="bsk-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0; padding: 0 24px 22px; color: #1c1917 !important; text-shadow: none !important">Quotes are planning estimates. Material prices change by town and supplier, so use the PDF as a budget guide and confirm before you buy.</p>
+</details>
+
+<details style="background: #fff; border: 1px solid  #1c1917; border-radius: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; min-height: 24px; font-weight: 600; font-size: 17px; color: #1c1917 !important; text-shadow: none !important">What is a white-label quote?
+<svg class="bsk-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0; padding: 0 24px 22px; color: #1c1917 !important; text-shadow: none !important">If you are a contractor or hardware business, we can set up quotes under your own brand. Message us on WhatsApp to discuss it.</p>
+</details>
+
+<details style="background: #fff; border: 1px solid  #1c1917; border-radius: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; min-height: 24px; font-weight: 600; font-size: 17px; color: #1c1917 !important; text-shadow: none !important">Can you work from my architect’s drawings?
+<svg class="bsk-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0; padding: 0 24px 22px; color: #1c1917 !important; text-shadow: none !important">Yes. Send PDFs or clear photos of the architectural, structural and services drawings on WhatsApp or email. We take off quantities for the trades you choose and send back a PDF schedule.</p>
+</details>
+
+<details style="background: #fff; border: 1px solid  #1c1917; border-radius: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; min-height: 24px; font-weight: 600; font-size: 17px; color: #1c1917 !important; text-shadow: none !important">Do you price the take-off too?
+<svg class="bsk-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0; padding: 0 24px 22px; color: #1c1917 !important; text-shadow: none !important">Tell us whether you want quantities only, or quantities with labour and materials costs, and whether to use your supplier prices. Message us on WhatsApp for rates.</p>
+</details>
+
+<details style="background: #fff; border: 1px solid  #1c1917; border-radius: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; min-height: 24px; font-weight: 600; font-size: 17px; color: #1c1917 !important; text-shadow: none !important">Are my drawings kept private?
+<svg class="bsk-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b8470f" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0; padding: 0 24px 22px; color: #1c1917 !important; text-shadow: none !important">Your drawings and project details are used only to prepare your estimate.</p>
+</details>
+
+</div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="background: #b8470f; color: #fff">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; line-height: 1.15">Ready to budget your build?</h2>
+<p style="margin: 0; font-size: 18px">Start a quote now, or message us if you need something custom.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="#quotes" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; background: #fff; color: #8f3509; font-weight: 600; font-size: 17px; border-radius: 10px; text-decoration: none">Get a quote</a>
+<a href="https://wa.me/254740692214" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border: 2px solid #fff; color: #fff; font-weight: 600; font-size: 17px; border-radius: 10px; text-decoration: none">WhatsApp us</a>
+</div>
+</div>
+</section>
+
+</main><!-- PRIVACY POLICY & TERMS -->
+<section id="privacy" style="padding: 32px 0 56px; border-top: 1px solid  #1c1917">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px">
+<details style="background: #fff; border: 2px solid  #1c1917; border-radius: 14px; padding: 18px 24px">
+<summary style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #1c1917; display: flex; justify-content: space-between; align-items: center">
+<span>Privacy Policy &amp; Terms of Service (Kenya Data Protection Act)</span>
+<span class="bsk-plus" style="font-size: 22px; color: #b8470f">+</span>
+</summary>
+<div style="margin-top: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; color:  #1c1917; line-height: 1.6">
+<p style="margin: 0"><strong>1. What we collect &amp; why:</strong> We collect your name, email address, WhatsApp/phone number, county/town, project measurements, and any architectural drawings you submit—solely to generate your construction estimate, deliver your PDF, and provide customer support.</p>
+<p style="margin: 0"><strong>2. Who accesses your data &amp; service providers:</strong> Your files are accessed only by authorized BuildSmart Kenya personnel preparing your estimate. To deliver our service, data is processed using trusted third-party platforms: <strong>Google Workspace</strong> (Forms, Sheets, Drive, Gmail), <strong>Paystack</strong> (M-Pesa/card payment processing), and <strong>WhatsApp</strong> (file delivery and support). We never sell your personal details or share them with hardware suppliers unless you explicitly request a supplier referral.</p>
+<p style="margin: 0"><strong>3. Data retention &amp; deletion rights:</strong> We retain quote records and drawings for up to <strong>12 months</strong> to support revisions and repeat project phases, after which they are deleted. Under Kenya's Data Protection Act (2019), you may request access to, correction of, or permanent deletion of your data at any time by messaging <strong>0740 692 214</strong> on WhatsApp or emailing <strong>bldsmartkenya@gmail.com</strong> (processed within 7 business days).</p>
+<p style="margin: 0"><strong>4. Terms &amp; Disclaimer:</strong> All material quantities and KSh figures are indicative planning estimates based on user-supplied inputs and reference rates. Always verify final quantities and local hardware prices with your fundi or supplier prior to purchasing.</p>
+</div>
+</details>
+</div>
+</section>
+
+<footer style="background: #1c1917; color: #d6cfc6">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 32px; display: flex; flex-wrap: wrap; gap: 40px; font-size: 15px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #faf8f5; font-size: 22px">BuildSmart Kenya</span>
+<p style="margin: 0; max-width: 340px">Instant materials and labour quotes for roofing, foundations, paving, septic tanks, windows &amp; doors, painting, and house construction, across Kenya.</p>
+</div>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 14px;">
+<span style="font-weight: 600; color: #faf8f5">Explore</span>
+<a href="#quotes" style="color: #d6cfc6">Get a quote</a>
+<a href="#services" style="color: #d6cfc6">Services</a>
+<a href="./contractors.html" style="color: #d6cfc6">For contractors</a>
+<a href="./shops.html" style="color: #d6cfc6">For shops</a>
+<a href="#faq" style="color: #d6cfc6">FAQ</a>
+</div>
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-weight: 600; color: #faf8f5">Contact</span>
+<a href="tel:+254740692214" style="color: #f2a679">+254 740 692 214</a>
+<a href="https://wa.me/254740692214" style="color: #f2a679">WhatsApp</a>
+<a href="mailto:bldsmartkenya@gmail.com" style="color: #f2a679">bldsmartkenya@gmail.com</a>
+</div>
+</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #44403c; font-size: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span>© 2026 BuildSmart Kenya. All rights reserved.</span>
+<span>Quotes are estimates for planning. Confirm prices with your supplier before buying.</span>
+</div>
+</footer>
+<a href="https://wa.me/254740692214" target="_blank" style="position: fixed; bottom: 72px; right: 18px; z-index: 999; display: inline-flex; align-items: center; gap: 8px; background: #15803d; color: #fff; font-weight: 600; font-size: 14px; padding: 12px 18px; border-radius: 999px; text-decoration: none; box-shadow: 0 8px 20px rgba(0,0,0,.22)">
+  Chat on WhatsApp
+</a>
+
+</div>
+
+<script>
+(function(){var f=document.getElementById('bsk-lead');if(!f)return;
+f.addEventListener('submit',function(e){e.preventDefault();
+var v=function(id){return document.getElementById(id).value.trim()};
+var m='Hello BuildSmart Kenya, I would like a take-off from my drawings.\nName: '+v('bsk-name')+'\nPhone: '+v('bsk-phone')+'\nProject type: '+v('bsk-type')+'\nScope: '+v('bsk-scope')+'\nI will attach the drawings in this chat.';
+window.open('https://wa.me/254740692214?text='+encodeURIComponent(m),'_blank','noopener');});})();
+</script>
+<script>
+  if (new URLSearchParams(window.location.search).get('quoted') === '1') {
+    var b = document.getElementById('bsk-quoted');
+    if (b) b.style.display = 'block';
+  }
+</script>
+<script>
+function bskQuick(){
+  var t=document.getElementById('bsk-trade').value;
+  var v=Math.max(1,Number(document.getElementById('bsk-area').value)||0);
+  var lbl=document.getElementById('bsk-area-lbl');
+  var btn=document.getElementById('bsk-form-go');
+  var mid=0,txt='',url='#quotes';
+  if(t==='roof'){
+    lbl.innerText='2. Enter Roof Area (Square Meters - m²)';mid=v*2150;
+    url='https://docs.google.com/forms/d/e/1FAIpQLSfxycQ9D9sPaJWYb5LJM5d6Cnt1nvhnvn0zgGDub-zEHZ4p9w/viewform';
+    txt='• Mabati sheets (28G/30G) + overlap wastage<br>• Treated cypress timber trusses, purlins &amp; fascia<br>• Ridge caps, roofing screws/nails &amp; fundi labour';
+  }else if(t==='foundation'){
+    lbl.innerText='2. Enter Ground Floor Footprint (Square Meters - m²)';mid=v*6800;
+    url='https://docs.google.com/forms/d/e/1FAIpQLScIavAug6-xkl3C0q-yPnHEaFeW61mca5tEG6S-xd73Nf-Z-A/viewform';
+    txt='• Strip trench cement bags, ballast &amp; sand tonnes<br>• D10/D12 reinforcement steel bars &amp; binding wire<br>• Foundation stones, DPM sheet &amp; labour';
+  }else if(t==='cabro'){
+    lbl.innerText='2. Enter Driveway / Yard Area (Square Meters - m²)';mid=v*1650;
+    url='https://docs.google.com/forms/d/e/1FAIpQLScnhGYKF6sHxccNfF5_2INs-RCFmYi0fPmXRea8aWtD3HS-Yg/viewform';
+    txt='• 60mm/80mm cabro block count + cut wastage<br>• Quarry dust bedding &amp; river sand tonnes<br>• Precast kerbs, channels &amp; laying labour';
+  }else if(t==='septic'){
+    lbl.innerText='2. Enter Number of Bedrooms (e.g., 3)';
+    var b=Math.min(10,Math.max(1,v));mid=145000+(b*22000);
+    url='https://docs.google.com/forms/d/e/1FAIpQLScU2pGIzjJM6MRultnHy1RpU-Qv7s3bUovm7CsmDKQRQxnqiQ/viewform';
+    txt='• Tank sizing for '+b+'-bedroom household capacity<br>• Machine-cut stones, waterproof cement &amp; BRC mesh<br>• Manhole covers, PVC pipes &amp; excavation';
+  }else if(t==='paint'){
+    lbl.innerText='2. Enter Wall Area (Square Meters - m²)';mid=v*480;
+    url='https://docs.google.com/forms/d/e/1FAIpQLSdnMkgxUuhRRCFdb1wJ0pXe59nEaueZTyxmB5OPgN4KX783ew/viewform';
+    txt='• 20L buckets of primer, undercoat &amp; emulsion<br>• Wall putty / filler bags, sandpaper &amp; rollers<br>• Interior &amp; exterior painter labour estimate';
+  }else if(t==='openings'){
+    lbl.innerText='2. Enter House Floor Area (Square Meters - m²)';mid=Math.max(6,v*0.22)*14500;
+    url='https://docs.google.com/forms/d/e/1FAIpQLScsHm9v0u84e_qlqCnvXzOs6POO92pXsBvRHbK37Hg27Q4hUw/viewform';
+    txt='• Standard, lounge &amp; bathroom vent windows<br>• Exterior security, interior &amp; patio doors<br>• Optional mild-steel burglar grilles &amp; site fitting';
+  }else{
+    lbl.innerText='2. Enter Total House Floor Area (Square Meters - m²)';mid=v*51000;
+    url='https://docs.google.com/forms/d/e/1FAIpQLScBKCuHSfIzso8WAd38ffcwLEI7W-eoyKWWwBzeT_j9_O0b2A/viewform';
+    txt='• Substructure, walling, ring beam &amp; roofing phases<br>• Plastering, flooring, doors, windows &amp; finishes<br>• Basic (~KSh 47k/m²) to Standard (~KSh 55k/m²) range';
+  }
+  var lo=Math.round((mid*0.90)/1000)*1000,hi=Math.round((mid*1.10)/1000)*1000;
+  document.getElementById('bsk-range').innerText='KSh '+lo.toLocaleString()+' – '+hi.toLocaleString();
+  document.getElementById('bsk-items').innerHTML=txt;
+  btn.href=url;btn.target='_blank';
+}
+bskQuick();
+</script>
+</body>
+</html>

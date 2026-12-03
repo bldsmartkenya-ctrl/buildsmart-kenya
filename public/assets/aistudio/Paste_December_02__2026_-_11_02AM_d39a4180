@@ -1,0 +1,262 @@
+Upgrade BuildSmart Kenya with the following cohesive improvements while keeping all existing single-trade calculators (Roofing, Foundation, Cabro, Septic Tank, Windows & Doors, and House Painting), the #owner Dispatch Desk, and existing integrations intact: 
+1. Unified Business Contact & Paystack Email Auto-Fill
+•	Ensure every visible and behind-the-scenes reference to our business email uses bldsmartkenya@gmail.com (replacing any older mwasaleko@gmail.com or bldsmart@gmail.com occurrences across the #owner authorized email check, footer, printable PDFs, and fallback messages) and phone +254 740 692 214. 
+•	Keep our existing 3 Paystack M-Pesa/card payment URLs (KSh 350, KSh 750, and KSh 1,000). Whenever a user clicks any Pay button, open the matching Paystack URL in a new tab with ?email=${encodeURIComponent(email.trim())} appended automatically (when email is provided), alongside a secondary "Order on WhatsApp (+254 740 692 214)" link beneath each button. 
+2. Dual "Type Your Own Name OR Pick Partner Shop" Branding Field
+Update the company/shop branding field across Quote Studio and the Contractor Request Form so contractors, supply-and-fix hardware stores, and homeowners can either type their own custom name OR select a partner yard: 
+•	Text Input: Label it "Company, Contractor, or Hardware Shop Name (Optional)" with placeholder "Type your own name (e.g. Kamau Builders or Maranatha Hardware)...". 
+•	Quick-Select Partner Dropdown: Right below or beside the input, add an optional dropdown labeled "Or pick a partner yard" with options: 
+1.	"Kiambu & Nairobi Benchmark Rates (Custom / Own Name)" (Default) 
+2.	"Maranatha Hardware — Kiambu / Gatundu" 
+3.	"List My Hardware Yard on BuildSmart →" (navigates/scrolls to the /shops partner onboarding form) 
+•	Behavior & Stamping: Selecting a partner yard auto-fills the text input while still allowing free manual editing. Stamp whatever name is in that field onto the dark Branded Quote Preview header, the printable PDF header, the WhatsApp share summary, and the businessName / name payload sent to our Google Apps Script /exec webhook (doPost). 
+3. Upgrade ONLY "Full House Construction" Into a 6-Step Interactive Wizard
+Keep all 6 single-trade calculators as fast single-screen forms, and convert Full House Construction in Quote Studio into a guided 6-step wizard with a "Step 1 of 6" → "Step 6 of 6" progress header, Back / Next buttons, and a live updating dark Branded Quote Preview card: 
+•	Step 1 (House Size & County): County selector (47 Kenyan counties), Bedrooms (1 to 5+ BR), Floor Area (m²), and House Type (Bungalow or Maisonette). 
+•	Step 2 (Finish & Roof Style): Finish Standard (Economy, Standard, Executive) and Roof Type (Box-Profile Mabati, Stone-Coated Decra Tiles, Flat Concrete Roof). 
+•	Step 3 (Soil & Foundation Conditions): Soil Type ("Normal Red Soil — Standard", "Black Cotton / Deep Trench (+KSh 220,000)", "Rocky Ground (+KSh 150,000)") and Water Table ("Standard", "High Water Table / Dewatering (+KSh 95,000)"). 
+•	Step 4 (Survey, County Approvals & NCA): Optional dropdowns (defaulting to "Not included") for: 
+o	Boundary Survey ("Not included" or "Include survey cost — KSh 45,000") 
+o	County Approvals ("Not included" or "Include county approval fees — KSh 120,000") 
+o	NCA Registration ("Not included" or "Include NCA compliance — KSh 35,000") 
+•	Step 5 (Water, Power & Waste Systems): Optional dropdowns (defaulting to "Not included") for: 
+o	Waste Management ("Not included", "Septic Tank & Soak Pit — KSh 160,000", "Biodigester System — KSh 210,000") 
+o	Water Solution ("Not included", "Piped + 5,000L Tank — KSh 150,000", "Full Borehole Setup — KSh 480,000") 
+o	Power Supply ("Not included", "KPLC Meter & Connection — KSh 75,000", "Solar Hybrid + KPLC — KSh 320,000") 
+4. Step 6: Executive Construction Budget Report & Deliverables
+Design Step 6 ("Your Report & Deliverables") in our Navy (#0B192C) & Gold (#D4AF37) architectural palette to convert visitors into paid unlocks: 
+•	Executive Budget Header Card: Display a prominent "TOTAL ESTIMATED PROJECT BUDGET" range in Kenyan Shillings (KSh), the calculated Cost per m² range, and a compact pill bar summarizing their exact Steps 1–5 selections. 
+•	3-Part Cost Split & 4-Phase M-Pesa Milestone Roadmap: 
+o	Show a visual horizontal stacked bar and itemized summary splitting the total into: 
+1.	Physical Building Materials (cement, Y10/Y12 steel, stones, sand, ballast, mabati, finishes) 
+2.	Fundi & Skilled Labour 
+3.	Site Prep, County Approvals & Water/Power/Waste Utilities (reflecting Steps 3–5; show KSh 0 — Not selected if none were added) 
+o	Below that, display a "4-Phase Build & M-Pesa Milestone Schedule" breaking the physical build budget into: 
+	Phase 1: Foundation & Ground Slab (22%) 
+	Phase 2: Walling & Concrete Frame (24%) 
+	Phase 3: Roofing, Windows & Security Doors (24%) 
+	Phase 4: Plaster, Tiles, Paint & Site Utilities (30%) 
+•	Lead Capture Bar & Dual Deliverables Box ("What You Get Today"): 
+o	Include clean inputs for Full Name, WhatsApp Number, Email Address, and our dual Company, Contractor, or Hardware Shop Name field. 
+o	Left Card (Free — KSh 0): "Free Executive Summary Report" with button "Email & Print Free Summary Report" — validates Name, WhatsApp, and Email, logs the full payload to our Google Apps Script /exec webhook (doPost) AND saves a new document in Firestore quotes (status: "held"), shows a confirmation banner, and opens a clean 1-page printable report stamped with BuildSmart Kenya (or the user's entered Company/Hardware Shop Name) and bldsmartkenya@gmail.com / +254 740 692 214. 
+o	Right Card (Featured Gold Border — KSh 1,000): "Unlock Exact Hardware Shopping List & Labour Schedule (KSh 1,000)" listing: 
+	✓ Exact bag-by-bag cement, Y10/Y12 steel bars, sand, ballast & mabati counts 
+	✓ 5%–10% extra allowance for site cutting & breakage 
+	✓ Verified regional material & labour rates ready to hand to hardware shops or fundis 
+	✓ Delivered on WhatsApp & email within 24 hours (with auto-release on Paystack payment) 
+	Primary button: "Pay KSh 1,000 via M-Pesa / Card (Paystack)" (saves the lead to Apps Script & Firestore if not yet logged, then opens the KSh 1,000 Paystack URL with ?email=${encodeURIComponent(email.trim())} appended), plus a secondary "Order on WhatsApp (+254 740 692 214)" link below it. 
+Ensure clean mobile responsiveness, comma-formatted KSh numbers, and smooth Back navigation from Step 6 to Step 5 without losing selections. 
+Add dynamic URL Co-Branding (?partner=...) across BuildSmart Kenya so any SACCO, land-selling company, investment chama, or hardware shop can share a personalized link that brands the calculator, printable PDF, and lead tracking automatically: 
+1.	Read & Persist ?partner= From the URL: 
+o	On initial load, check URLSearchParams for ?partner= (and also support ?shop= as an alias). Decode URI spaces/plus signs cleanly (e.g., ?partner=Kiambu+SACCO or ?partner=Kiambu%20SACCO → "Kiambu SACCO"). 
+o	Store the active partnerName in React state and sessionStorage so it stays active even if the user navigates between tabs or steps. 
+2.	Display Co-Branded Banner & Stamp All Outputs: 
+o	When partnerName is present, show a sleek Navy & Gold co-branded badge right under the main header and inside Quote Studio: "Official Building Budget Desk • [partnerName] × BuildSmart Kenya" (with a subtle "Clear" link if the user wants to switch back to standard BuildSmart branding). 
+o	Pre-fill or display [partnerName] on the Branded Quote Preview card, the printable PDF header, the WhatsApp summary message, and pass partner: partnerName in the JSON payload sent to our Google Apps Script /exec webhook (doPost) and Firestore quotes document. 
+3.	Add a 1-Click "Partner Link Generator" Inside #owner Dispatch Desk: 
+o	Inside the #owner Dispatch Desk, add a compact "Generate Co-Branded Partner Link" tool where I can type any organization name (e.g., Optiven, Kiambu SACCO, Maranatha Hardware) and immediately copy the ready-to-share URL (https://buildsmartkenya.netlify.app/?partner=...) or open a pre-filled WhatsApp message to send that link directly to the partner.  
+Add an interactive "SACCO Loan & Investment Chama Financing Planner" card inside Step 6 ("Your Report & Deliverables") of the Full House Construction wizard, placed directly beneath the 4-Phase M-Pesa Milestone Schedule and above the Free vs. Paid Deliverables box: 
+4.	Toggleable Card (Collapsed by Default): 
+o	Show a sleek Navy & Gold toggle header: "Planning via a SACCO Loan or Investment Chama? View Monthly & Per-Member Breakdown ▾" (collapsed by default so regular cash builders stay focused, expanding smoothly when clicked). 
+o	Inside the expanded card, provide a clean 2-tab switcher: "SACCO / Bank Loan" and "Investment Chama Split". 
+5.	Tab 1 — SACCO / Microfinance Loan Calculator: 
+o	Inputs: 
+1.	Member Deposit %: Quick pills for 10%, 20% (default), and 30%. 
+2.	Loan Period: Quick pills for 24 mos, 36 mos, 48 mos (default), and 60 mos. 
+3.	Annual Interest Rate (%): Compact number input defaulting to 13 (13% p.a. reducing balance, editable). 
+o	Live Outputs (calculated from the midpoint of the Step 6 Total Estimated Budget): 
+1.	Required Member Deposit (KSh) 
+2.	SACCO Loan Amount (KSh) 
+3.	Estimated Monthly Repayment (KSh / month) using standard reducing-balance amortization: M = P * [r(1+r)^n] / [(1+r)^n - 1], where r = (annualRate / 100) / 12 and n = months. 
+4.	Include a concise disclaimer note: "Indicative repayment at 13% p.a. reducing balance. Unlock the KSh 1,000 Verified Schedule for formal SACCO loan vetting." 
+6.	Tab 2 — Investment Chama / Joint Build Split: 
+o	Inputs: 
+1.	Number of Chama Members: Number input / stepper defaulting to 10 (range 2 to 50). 
+2.	Target Build Duration: Quick pills for 6 mos, 12 mos (default), 18 mos, and 24 mos. 
+o	Live Outputs: 
+1.	Total Budget Per Member (KSh) (Total Midpoint / Members) 
+2.	Monthly Savings Per Member (KSh / month) (Total Per Member / Months) 
+3.	Per-Member Contribution by Phase: Compact 4-row list showing each member's share for Phase 1: Foundation (22%), Phase 2: Walling (24%), Phase 3: Roofing & Openings (24%), and Phase 4: Finishes & Utilities (30%). 
+7.	Include on Printable Summary & Webhook Payload: 
+o	Whenever the user expands and uses either the SACCO Loan or Chama Split planner, include that financing summary block on the Free Printable 1-Page Executive Summary Report and pass financingMode and financingSummary inside the JSON payload sent to our Google Apps Script /exec webhook (doPost)
+Add a dedicated "Partners (SACCOs & Land)" view/route (/partners and accessible from the top navigation alongside Home, Shops, and Contractors) tailored specifically to Kenyan Land-Selling Companies, SACCOs, Microfinance Lenders, and Investment Chamas: 
+1.	Navy & Gold Institutional Hero Section: 
+o	Headline: "Co-Branded Construction Budget Desk for Land Companies, SACCOs & Investment Chamas" 
+o	Subheadline: "Help your plot buyers, loan applicants, and chama members calculate realistic Kenyan building budgets in 60 seconds—stamped with your institution's name." 
+o	Primary CTA button: "Get Your Free Co-Branded Link ↓" (smooth-scrolls to the partner onboarding form) and secondary button: "Preview Live Demo (?partner=Demo%20SACCO)". 
+2.	3 Institutional Use-Case Cards (Grid Layout): 
+o	Card 1 — Land-Selling Companies & Developers: 
+	Bullets: ✓ Boost plot conversions in Ruiru, Juja, Thika, Kitengela & Nakuru, ✓ Embed your custom ?partner= link in WhatsApp buyer groups & brochures, ✓ Buyers see clear 4-phase build costs right after booking a plot. 
+o	Card 2 — SACCOs & Microfinance Credit Teams: 
+	Bullets: ✓ Standardized preliminary construction budgets for development loan vetting, ✓ Built-in deposit & monthly reducing-balance repayment breakdown, ✓ Verified material & labour schedules (KSh 1,000 – 2,500) delivered within 24 hours. 
+o	Card 3 — Investment Chamas & Housing Co-ops: 
+	Bullets: ✓ Automatic per-member total & phase-by-phase contribution splits, ✓ Transparent bag-by-bag hardware lists so group funds are never inflated, ✓ Ideal for joint residential, rental, or boundary-wall projects. 
+3.	Partner Onboarding & Instant Link Generator Form: 
+o	Form fields: 
+	Institution / Organization Name (required, e.g., Gatundu Progress SACCO or Prime Plots Ltd) 
+	Institution Type (dropdown: Land-Selling Company / Developer, SACCO / Credit Union, Microfinance Lender, Investment Chama / Housing Co-op) 
+	Contact Person & Role (e.g., Jane Wanjiku — Credit Manager / Sales Lead) 
+	WhatsApp Phone Number (required) 
+	Official Email Address (required) 
+	Primary County / Town (e.g., Kiambu / Ruiru / Thika / Nairobi) 
+o	Submission Behavior: 
+	On submit, send the payload (trade: "Institutional Partner", project: "[Institution Type] - [Organization Name]", name, phone, email, county, status: "Partner Request") to our Google Apps Script /exec webhook (doPost) and Firestore quotes collection. 
+	Immediately display a confirmation card showing their ready-to-share custom URL (https://buildsmartkenya.netlify.app/?partner=${encodeURIComponent(orgName.trim())}) with a 1-Click Copy Link button, a "Test Your Branded Calculator Now" button, and an "Activate Official Partnership on WhatsApp (+254 740 692 214)" button. 
+Keep the design clean, responsive on mobile, and consistent with our Navy (#0B192C) & Gold (#D4AF37) theme. 
+Add a dedicated "Builder Toolkits (Templates)" section and top-navigation link (/toolkits) on BuildSmart Kenya so homeowners, diaspora builders, and contractors can buy and download self-serve 2026 Kenyan construction spreadsheets and checklists 24/7 via Paystack M-Pesa/Card: 
+8.	Navy & Gold Storefront Header: 
+o	Title: "Self-Serve Kenyan Home Builder Toolkits & Spreadsheets" 
+o	Subtitle: "Instant download via M-Pesa or Card. Plug in your floor area or local hardware prices and track every bag of cement and fundi milestone—zero waiting." 
+9.	4-Card Digital Product Grid (Responsive Desktop Grid / Mobile Stack): 
+o	Card 1 (Featured Best-Seller — Gold Border): "2026 Kenyan Home Builder Budget & M-Pesa Tracker (Excel + Google Sheets)" — KSh 1,500 
+1.	Bullets: ✓ Auto-calculates cement, Y10/Y12 steel, stones, sand & mabati for 2BR–4BR houses, ✓ Built-in 4-Phase M-Pesa Milestone & Receipt Tracker (stops fundi overcharging), ✓ Instant download immediately after M-Pesa or Card payment 
+2.	Button: "Buy & Download Now — KSh 1,500" (links to our Paystack Digital Product URL, with fallback WhatsApp order button +254 740 692 214). 
+o	Card 2: "6-in-1 Trade Material Calculator Spreadsheet" — KSh 950 
+1.	Bullets: ✓ Dedicated tabs for Roofing, Foundation, Cabro, Septic Tank, Perimeter Wall & Painting, ✓ Editable local hardware unit rates (Nairobi, Kiambu, Thika, Nakuru & 47 counties), ✓ Ideal for contractors, foremen & hardware counter staff 
+2.	Button: "Buy & Download Now — KSh 950". 
+o	Card 3: "Kenyan Fundi Contract & Site Inspection Pack (PDF + Editable Word)" — KSh 750 
+1.	Bullets: ✓ Milestone-based Fundi Labour Agreement template (protects your deposit), ✓ On-site Hardware Delivery Checklist (verify Gauge 30 mabati, D12 steel & cement), ✓ Step-by-step plot-to-move-in checklist 
+2.	Button: "Buy & Download Now — KSh 750". 
+o	Card 4 (Best Value Bundle): "Complete Kenyan Builder Master Bundle (All 3 Toolkits)" — KSh 2,500 (Save KSh 700) 
+1.	Bullets: ✓ Includes the 2026 Home Builder Budget Tracker + 6-in-1 Trade Sheet + Fundi Contract Pack, ✓ Lifetime access & 2026 Kenyan rate benchmarks, ✓ Instant ZIP download via Paystack M-Pesa / Card 
+2.	Button: "Get Complete Bundle — KSh 2,500". 
+10.	Trust & Instant Delivery Bar Below Grid: 
+o	Show clear badges: "Instant M-Pesa & Card Checkout (Paystack)" • "Works on Phone & Laptop (Excel / Google Sheets)" • "Need a Custom Verified Quote Instead? Switch to Quote Studio →". 
+  Add a dedicated "Architectural Technicians & Draughtsmen White-Label" offer inside our Institutional Partners section (/partners) and update our branding labels so freelance draughtsmen and design studios can resell BuildSmart schedules under their own studio name: 
+1.	Add a 4th Partner Card on /partners ("Draughtsmen & Design Studios — White-Label Reseller"): 
+o	Place it prominently in the /partners grid alongside Land Companies, SACCOs, and Investment Chamas. 
+o	Headline: "Draughtsmen & Architectural Technicians" 
+o	Sub-badge: "WHITE-LABEL RESELLER • EARN KSH 1,500–3,000 PER PLAN" 
+o	Bullet points: 
+	✓ Turn every house plan into an extra KSh 2,500 – 4,000 sale without doing manual takeoff math 
+	✓ Pay only KSh 1,000 wholesale per verified Full House schedule (or KSh 4,000 for a 5-plan studio pack) 
+	✓ 100% white-labeled PDF stamped with YOUR studio name & phone number within 24 hours 
+o	Action Button inside card: "Get 1 Free Sample PDF With Your Studio Name" — opens a pre-filled WhatsApp message to +254 740 692 214 ("Habari BuildSmart Kenya, I am an architectural draughtsman/designer. Please send me 1 free sample construction budget PDF stamped with my studio name."). 
+2.	Include Design Studios in Partner Onboarding & Branding Inputs: 
+o	Add "Architectural Draughtsman / Design Studio" to the Institution Type dropdown on the /partners onboarding form. 
+o	Update the dual branding text input placeholder across Quote Studio and Contractor forms to: "Type your own name (e.g. Kamau Design Studio, Kamau Builders, or Maranatha Hardware)...". 
+Enhance the "Draughtsmen & Architectural Technicians White-Label Reseller" flow on /partners and Quote Studio so architectural technicians can upload floor plans and receive 100% white-labeled PDFs with zero BuildSmart branding exposed to their clients: 
+11.	Upgrade the Draughtsmen Card on /partners With 2 Clear Actions: 
+o	Keep "Get 1 Free Sample PDF With Your Studio Name" (pre-filled WhatsApp to +254 740 692 214). 
+o	Add a primary gold button: "Buy 5-Plan Studio Bundle — KSh 4,000 (Save KSh 1,000)" linked to our Paystack bundle checkout (with ?email= auto-fill) plus a "Submit a Floor Plan PDF Now" button that opens the Drawing Take-Off intake. 
+12.	Add "White-Label Studio Mode & Floor Plan Reference" to Quote Studio / Drawing Take-Off: 
+o	When a user selects "Architectural Draughtsman / Design Studio" (or checks "White-Label Mode — Hide BuildSmart Branding for My Client"): 
+1.	Require Studio Name and Studio Phone Number. 
+Add a Floor Plan File / Link field (accepting a PDF/image upload or Google Drive/WhatsApp drawing note) so technicians can attach their actual architectural floor Upgrade BuildSmart Kenya with the following cohesive improvements while keeping all existing single-trade calculators (Roofing, Foundation, Cabro, Septic Tank, Windows & Doors, and House Painting), the #owner Dispatch Desk, and existing integrations intact: 
+1. Unified Business Contact & Paystack Email Auto-Fill
+•	Ensure every visible and behind-the-scenes reference to our business email uses bldsmartkenya@gmail.com (replacing any older mwasaleko@gmail.com or bldsmart@gmail.com occurrences across the #owner authorized email check, footer, printable PDFs, and fallback messages) and phone +254 740 692 214. 
+•	Keep our existing 3 Paystack M-Pesa/card payment URLs (KSh 350, KSh 750, and KSh 1,000). Whenever a user clicks any Pay button, open the matching Paystack URL in a new tab with ?email=${encodeURIComponent(email.trim())} appended automatically (when email is provided), alongside a secondary "Order on WhatsApp (+254 740 692 214)" link beneath each button. 
+2. Dual "Type Your Own Name OR Pick Partner Shop" Branding Field
+Update the company/shop branding field across Quote Studio and the Contractor Request Form so contractors, supply-and-fix hardware stores, and homeowners can either type their own custom name OR select a partner yard: 
+•	Text Input: Label it "Company, Contractor, or Hardware Shop Name (Optional)" with placeholder "Type your own name (e.g. Kamau Design Studio, Kamau Builders, or Maranatha Hardware)...". 
+•	Quick-Select Partner Dropdown: Right below or beside the input, add an optional dropdown labeled "Or pick a partner yard" with options: 
+1.	"Kiambu & Nairobi Benchmark Rates (Custom / Own Name)" (Default) 
+2.	"Maranatha Hardware — Kiambu / Gatundu" 
+3.	"List My Hardware Yard on BuildSmart →" (navigates/scrolls to the /shops partner onboarding form) 
+•	Behavior & Stamping: Selecting a partner yard auto-fills the text input while still allowing free manual editing. Stamp whatever name is in that field onto the dark Branded Quote Preview header, the printable PDF header, the WhatsApp share summary, and the businessName / name payload sent to our Google Apps Script /exec webhook (doPost). 
+3. Upgrade ONLY "Full House Construction" Into a 6-Step Interactive Wizard
+Keep all 6 single-trade calculators as fast single-screen forms, and convert Full House Construction in Quote Studio into a guided 6-step wizard with a "Step 1 of 6" → "Step 6 of 6" progress header, Back / Next buttons, and a live updating dark Branded Quote Preview card: 
+•	Step 1 (House Size & County): County selector (47 Kenyan counties), Bedrooms (1 to 5+ BR), Floor Area (m²), and House Type (Bungalow or Maisonette). 
+•	Step 2 (Finish & Roof Style): Finish Standard (Economy, Standard, Executive) and Roof Type (Box-Profile Mabati, Stone-Coated Decra Tiles, Flat Concrete Roof). 
+•	Step 3 (Soil & Foundation Conditions): Soil Type ("Normal Red Soil — Standard", "Black Cotton / Deep Trench (+KSh 220,000)", "Rocky Ground (+KSh 150,000)") and Water Table ("Standard", "High Water Table / Dewatering (+KSh 95,000)"). 
+•	Step 4 (Survey, County Approvals & NCA): Optional dropdowns (defaulting to "Not included") for: 
+o	Boundary Survey ("Not included" or "Include survey cost — KSh 45,000") 
+o	County Approvals ("Not included" or "Include county approval fees — KSh 120,000") 
+o	NCA Registration ("Not included" or "Include NCA compliance — KSh 35,000") 
+•	Step 5 (Water, Power & Waste Systems): Optional dropdowns (defaulting to "Not included") for: 
+o	Waste Management ("Not included", "Septic Tank & Soak Pit — KSh 160,000", "Biodigester System — KSh 210,000") 
+o	Water Solution ("Not included", "Piped + 5,000L Tank — KSh 150,000", "Full Borehole Setup — KSh 480,000") 
+o	Power Supply ("Not included", "KPLC Meter & Connection — KSh 75,000", "Solar Hybrid + KPLC — KSh 320,000") 
+4. Step 6: Executive Construction Budget Report & Deliverables
+Design Step 6 ("Your Report & Deliverables") in our Navy (#0B192C) & Gold (#D4AF37) architectural palette to convert visitors into paid unlocks: 
+•	Executive Budget Header Card: Display a prominent "TOTAL ESTIMATED PROJECT BUDGET" range in Kenyan Shillings (KSh), the calculated Cost per m² range, and a compact pill bar summarizing their exact Steps 1–5 selections. 
+•	3-Part Cost Split & 4-Phase M-Pesa Milestone Roadmap: 
+o	Show a visual horizontal stacked bar and itemized summary splitting the total into: 
+1.	Physical Building Materials (cement, Y10/Y12 steel, stones, sand, ballast, mabati, finishes) 
+2.	Fundi & Skilled Labour 
+3.	Site Prep, County Approvals & Water/Power/Waste Utilities (reflecting Steps 3–5; show KSh 0 — Not selected if none were added) 
+o	Below that, display a "4-Phase Build & M-Pesa Milestone Schedule" breaking the physical build budget into: 
+	Phase 1: Foundation & Ground Slab (22%) 
+	Phase 2: Walling & Concrete Frame (24%) 
+	Phase 3: Roofing, Windows & Security Doors (24%) 
+	Phase 4: Plaster, Tiles, Paint & Site Utilities (30%) 
+•	Lead Capture Bar & Dual Deliverables Box ("What You Get Today"): 
+o	Include clean inputs for Full Name, WhatsApp Number, Email Address, and our dual Company, Contractor, or Hardware Shop Name field. 
+o	Left Card (Free — KSh 0): "Free Executive Summary Report" with button "Email & Print Free Summary Report" — validates Name, WhatsApp, and Email, logs the full payload to our Google Apps Script /exec webhook (doPost) AND saves a new document in Firestore quotes (status: "held"), shows a confirmation banner, and opens a clean 1-page printable report stamped with BuildSmart Kenya (or the user's entered Company/Hardware Shop Name) and bldsmartkenya@gmail.com / +254 740 692 214. 
+o	Right Card (Featured Gold Border — KSh 1,000): "Unlock Exact Hardware Shopping List & Labour Schedule (KSh 1,000)" listing: 
+	✓ Exact bag-by-bag cement, Y10/Y12 steel bars, sand, ballast & mabati counts 
+	✓ 5%–10% extra allowance for site cutting & breakage 
+	✓ Verified regional material & labour rates ready to hand to hardware shops or fundis 
+	✓ Delivered on WhatsApp & email within 24 hours (with auto-release on Paystack payment) 
+	Primary button: "Pay KSh 1,000 via M-Pesa / Card (Paystack)" (saves the lead to Apps Script & Firestore if not yet logged, then opens the KSh 1,000 Paystack URL with ?email=${encodeURIComponent(email.trim())} appended), plus a secondary "Order on WhatsApp (+254 740 692 214)" link below it. 
+5. Dynamic URL Co-Branding (?partner=...) & #owner Link Generator
+•	Read & Persist ?partner= From the URL: On initial load, check URLSearchParams for ?partner= (and ?shop= as an alias), decode spaces/plus signs cleanly, and persist partnerName in React state and sessionStorage. 
+•	Display Co-Branded Banner & Stamp Outputs: Show a Navy & Gold badge "Official Building Budget Desk • [partnerName] × BuildSmart Kenya" (with a subtle "Clear" link), display [partnerName] on the Branded Quote Preview, printable PDF, WhatsApp summary, and pass partner: partnerName to our Apps Script /exec webhook and Firestore quotes collection. 
+•	Partner Link Generator in #owner Dispatch Desk: Add a compact "Generate Co-Branded Partner Link" tool where I can type any organization name and copy https://buildsmartkenya.netlify.app/?partner=... or open a pre-filled WhatsApp message. 
+6. Institutional Partners Page (/partners) & Draughtsmen White-Label Flow
+Add a dedicated "Partners (SACCOs & Land)" route (/partners and accessible from the top navigation alongside Home, Shops, and Contractors): 
+•	Navy & Gold Institutional Hero: Headline "Co-Branded Construction Budget Desk for Land Companies, SACCOs & Investment Chamas" with CTA "Get Your Free Co-Branded Link ↓" and "Preview Live Demo (?partner=Demo%20SACCO)". 
+•	4 Institutional Use-Case Cards (Grid Layout): 
+1.	Land-Selling Companies & Developers: Boost plot conversions in Ruiru, Juja, Thika, Kitengela & Nakuru; embed custom ?partner= links in WhatsApp buyer groups; show clear 4-phase build costs. 
+2.	SACCOs & Microfinance Credit Teams: Standardized preliminary construction budgets for development loan vetting; verified schedules (KSh 1,000 – 2,500) delivered within 24 hours. 
+3.	Investment Chamas & Housing Co-ops: Transparent bag-by-bag hardware lists so group funds are never inflated across joint residential or rental builds. 
+4.	Draughtsmen & Architectural Technicians (White-Label Reseller — Earn KSh 1,500–3,000 Per Plan): Pay only KSh 1,000 wholesale per verified Full House schedule (or KSh 4,000 for a 5-plan studio bundle); 100% white-labeled PDF stamped with their studio name & phone number within 24 hours. Include buttons: "Get 1 Free Sample PDF With Your Studio Name" (pre-filled WhatsApp to +254 740 692 214), "Buy 5-Plan Studio Bundle — KSh 4,000 (Save KSh 1,000)", and "Submit a Floor Plan PDF Now". 
+•	White-Label Studio Mode & Floor Plan Upload: When a user selects "Architectural Draughtsman / Design Studio" or checks "White-Label Mode — Hide BuildSmart Branding for My Client", require Studio Name and Studio Phone Number, provide a Floor Plan File / Link field (accepting PDF/image upload or Drive/WhatsApp link), hide all BuildSmart branding/prices on the printable PDF preview, and log whiteLabel: true and studioName to Apps Script. 
+2.	plan. 
+3.	On the generated printable PDF preview, completely hide any "BuildSmart Kenya" logo, footer, or wholesale price—displaying only the draughtsman's Studio Name, Studio Contact, and the client's project schedule. 
+4.	Log whiteLabel: true and studioName in the JSON payload sent to our Google Apps Script /exec webhook (doPost) so our desk knows to email the clean white-label PDF back to the draughtsman rather than the end client. 
+Add a dedicated "Interior & Fit-Out" suite directly inside Quote Studio alongside our existing structural calculators, controlled by a clean 2-pill mode switcher at the top of Quote Studio ("Structural & Exterior (7)" vs. "Interior & Fit-Out (4)") so the screen stays uncluttered while connecting seamlessly to our Calc.gs backend (gypsum_ceiling, kitchen_cabinets, bedroom_wardrobes, and tv_feature_wall): 
+13.	Trade 1 — Gypsum Ceiling & LED Lighting (tradeKey: "gypsum_ceiling" • KSh 500 Paystack unlock): 
+o	Inputs: 
+1.	area: Ceiling area (m², default 24) 
+2.	style_mult: Ceiling Style selector ("Flat Ceiling" = 1.0, "Center Island Drop" = 1.15, "Step / Cove Tray + LED" = 1.25) 
+3.	tier_mult: Finish Tier selector ("Standard Local Finish" = 1.0, "Executive Finish" = 1.35) 
+4.	County selector (47 Kenyan counties) 
+o	Live Calculation & Line Items (matching Calc.gs): 
+1.	9mm Gypsum Boards (8ft × 4ft, +10% wastage): Math.ceil((area / 2.88) * 1.10 * style_mult) boards @ Math.round(1150 * tier_mult) 
+2.	Galvanized Channels & Studs (3m): Math.ceil(area * 1.15 * style_mult) lengths @ 360 
+3.	Gypsum Filler (25kg), Screws & Joint Tape: Math.ceil(area / 45) sets @ 2100 
+4.	LED Strip Rolls (5m) & Downlight Kits (when style_mult > 1.0): Math.ceil(area / 5) kits @ 1400 
+5.	Gypsum Ceiling & Lighting Fundi Labour: 32% of materials total. 
+o	Paystack unlock link: https://paystack.shop/pay/15ybf25maj (KSh 500 with ?email= auto-fill). 
+14.	Trade 2 — Kitchen Cabinets & Countertop (tradeKey: "kitchen_cabinets" • KSh 750 Paystack unlock): 
+o	Inputs: 
+1.	Layout helper (Straight Wall, L-Shape, U-Shape) + lm: Total linear metres (m, default 4.5) 
+2.	r_mdf: Board Finish ("Melamine MDF (18mm)" = 4000, "Marine Waterproof Board" = 5500, "High-Gloss Acrylic" = 6500) 
+3.	r_top: Countertop Slab ("Natural Granite" = 8000, "Engineered Quartz" = 13000, "No Countertop" = 0) 
+4.	County selector 
+o	Live Calculation & Line Items (matching Calc.gs): 
+1.	18mm Cabinet Boards (8ft × 4ft): Math.ceil(lm * 2.2) boards @ r_mdf 
+2.	Backing Boards (8×4) & PVC Edge Banding: Math.ceil(lm * 0.65) sets @ 2200 
+3.	Soft-Close Hinges, Runners & Handles: Math.ceil(lm * 5) sets @ 650 
+4.	Granite / Quartz Countertop Slab (when r_top > 0): Math.ceil(lm * 1.05) m @ r_top 
+5.	Cabinetry Carpenter & Mason Labour: 35% of materials total. 
+o	Paystack unlock link: our existing KSh 750 Paystack link (with ?email= auto-fill). 
+15.	Trade 3 — Bedroom Wardrobes (tradeKey: "bedroom_wardrobes" • KSh 500 Paystack unlock): 
+o	Inputs: 
+1.	width: Wardrobe width (m, default 2.4) 
+2.	height: Wardrobe height (m, default 2.4) 
+3.	units: Number of bedrooms/units (default 1) 
+4.	Door Style ("Hinged Doors" vs. "Aluminium Sliding Doors (+KSh 6,500/unit)") 
+5.	County selector 
+o	Live Calculation & Line Items (matching Calc.gs): 
+1.	18mm Melamine Wardrobe Boards (8ft × 4ft): Math.ceil(width * (height / 2.4) * 2.4 * units) boards @ 4000 
+2.	Backing Sheets, Hanging Rails & Hinges: units sets @ 4800 (plus 6500 * units if sliding doors selected) 
+3.	Wardrobe Joinery & Installation Labour: 32% of materials total. 
+o	Paystack unlock link: https://paystack.shop/pay/15ybf25maj (KSh 500 with ?email= auto-fill). 
+16.	Trade 4 — TV Feature Wall & Fluted WPC Panels (tradeKey: "tv_feature_wall" • KSh 350 Paystack unlock): 
+o	Inputs: 
+1.	width: Feature wall width (m, default 3.0) 
+2.	Finish Style ("WPC Fluted Panels + Floating Console", "Gypsum Frame + LED Backlit", "MDF Cladding") 
+3.	County selector 
+o	Live Calculation & Line Items (matching Calc.gs): 
+1.	WPC Fluted Acoustic Panels (2.9m × 160mm, +8% waste): Math.ceil((width / 0.16) * 1.08) panels @ 1550 
+2.	Floating MDF Console, Adhesive & Backlit LED Kit: 1 set @ 8500 
+3.	Feature Wall & LED Mounting Labour: 30% of materials total. 
+o	Paystack unlock link: https://paystack.shop/pay/1suxw428h- (KSh 350 with ?email= auto-fill). 
+17.	Seamless Integration Across Existing UI: 
+o	Connect all 4 Interior calculators to our existing dark Branded Quote Preview card, dual Company / Carpenter / Board Shop Name field, printable PDF generator (bldsmartkenya@gmail.com / +254 740 692 214), and Google Apps Script /exec + Firestore quotes logging. 
+o	Also mention Gypsum Installers, Carpenters & MDF/Board Yards on our /contractors and /shops partner sections. 
+1.	
+18.	
+
