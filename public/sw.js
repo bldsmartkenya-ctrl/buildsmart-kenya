@@ -3,7 +3,7 @@
  * Provides offline caching for calculators, schedules, and assets on rural construction sites.
  */
 
-const CACHE_NAME = 'bsk-cache-v2';
+const CACHE_NAME = 'bsk-cache-v3';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
@@ -54,14 +54,16 @@ self.addEventListener('fetch', (event) => {
   // Bypass chrome extensions or non-HTTP schemes
   if (!url.protocol.startsWith('http')) return;
 
-  // Never cache backend API calls, Vite dev client internals, or Google Auth / Firestore calls
+  // Never intercept backend API calls, Vite dev client internals, or Google Auth / Firebase calls
   if (
     url.pathname.startsWith('/api/') ||
     url.pathname.startsWith('/@vite') ||
     url.pathname.startsWith('/node_modules/') ||
-    url.hostname.includes('firestore.googleapis.com') ||
-    url.hostname.includes('identitytoolkit.googleapis.com') ||
-    url.hostname.includes('securetoken.googleapis.com')
+    url.hostname.includes('googleapis.com') ||
+    url.hostname.includes('google.com') ||
+    url.hostname.includes('google.com') ||
+    url.hostname.includes('firebaseapp.com') ||
+    url.hostname.includes('paystack.co')
   ) {
     return;
   }
@@ -96,7 +98,6 @@ self.addEventListener('fetch', (event) => {
               request.destination === 'script' ||
               request.destination === 'font' ||
               request.destination === 'image' ||
-              url.hostname.includes('fonts.googleapis.com') ||
               url.hostname.includes('fonts.gstatic.com'))
           ) {
             const responseClone = networkResponse.clone();
