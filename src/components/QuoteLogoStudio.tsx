@@ -2364,7 +2364,7 @@ export const QuoteLogoStudio: React.FC<QuoteLogoStudioProps> = ({
                   <div className="flex flex-wrap items-center gap-2">
                     <a
                       href={`https://wa.me/?text=${encodeURIComponent(
-                        `BuildSmart Kenya Estimate (${trade.shortName} · ${regionName}):\nSize: ${measurementInput || trade.defaultInput} ${trade.unitLabel}\nEstimated Total: KSh ${activeGrandTotal.toLocaleString()}\nCalculate yours: https://buildsmartkenya.netlify.app/`
+                        `BuildSmart Kenya Estimate {trade.shortName} · ${region?.name || 'Nairobi Metro'}:\nSize: ${measurementInput || trade.defaultInput} ${trade.unitLabel}\nEstimated Total: KSh ${activeGrandTotal.toLocaleString()}\nCalculate yours: https://buildsmartkenya26.netlify.app/`
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
