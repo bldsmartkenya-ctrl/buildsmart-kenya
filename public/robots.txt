@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://buildsmartkenya254.netlify.app/sitemap.xml
+Sitemap: https://buildsmartkenya26.netlify.app/sitemap.xml

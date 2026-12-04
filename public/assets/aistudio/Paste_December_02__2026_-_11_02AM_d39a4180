@@ -54,7 +54,7 @@ o	Store the active partnerName in React state and sessionStorage so it stays act
 o	When partnerName is present, show a sleek Navy & Gold co-branded badge right under the main header and inside Quote Studio: "Official Building Budget Desk • [partnerName] × BuildSmart Kenya" (with a subtle "Clear" link if the user wants to switch back to standard BuildSmart branding). 
 o	Pre-fill or display [partnerName] on the Branded Quote Preview card, the printable PDF header, the WhatsApp summary message, and pass partner: partnerName in the JSON payload sent to our Google Apps Script /exec webhook (doPost) and Firestore quotes document. 
 3.	Add a 1-Click "Partner Link Generator" Inside #owner Dispatch Desk: 
-o	Inside the #owner Dispatch Desk, add a compact "Generate Co-Branded Partner Link" tool where I can type any organization name (e.g., Optiven, Kiambu SACCO, Maranatha Hardware) and immediately copy the ready-to-share URL (https://buildsmartkenya254.netlify.app/?partner=...) or open a pre-filled WhatsApp message to send that link directly to the partner.  
+o	Inside the #owner Dispatch Desk, add a compact "Generate Co-Branded Partner Link" tool where I can type any organization name (e.g., Optiven, Kiambu SACCO, Maranatha Hardware) and immediately copy the ready-to-share URL (https://buildsmartkenya26.netlify.app/?partner=...) or open a pre-filled WhatsApp message to send that link directly to the partner.  
 Add an interactive "SACCO Loan & Investment Chama Financing Planner" card inside Step 6 ("Your Report & Deliverables") of the Full House Construction wizard, placed directly beneath the 4-Phase M-Pesa Milestone Schedule and above the Free vs. Paid Deliverables box: 
 4.	Toggleable Card (Collapsed by Default): 
 o	Show a sleek Navy & Gold toggle header: "Planning via a SACCO Loan or Investment Chama? View Monthly & Per-Member Breakdown ▾" (collapsed by default so regular cash builders stay focused, expanding smoothly when clicked). 
@@ -101,7 +101,7 @@ o	Form fields:
 	Primary County / Town (e.g., Kiambu / Ruiru / Thika / Nairobi) 
 o	Submission Behavior: 
 	On submit, send the payload (trade: "Institutional Partner", project: "[Institution Type] - [Organization Name]", name, phone, email, county, status: "Partner Request") to our Google Apps Script /exec webhook (doPost) and Firestore quotes collection. 
-	Immediately display a confirmation card showing their ready-to-share custom URL (https://buildsmartkenya254.netlify.app/?partner=${encodeURIComponent(orgName.trim())}) with a 1-Click Copy Link button, a "Test Your Branded Calculator Now" button, and an "Activate Official Partnership on WhatsApp (+254 740 692 214)" button. 
+	Immediately display a confirmation card showing their ready-to-share custom URL (https://buildsmartkenya26.netlify.app/?partner=${encodeURIComponent(orgName.trim())}) with a 1-Click Copy Link button, a "Test Your Branded Calculator Now" button, and an "Activate Official Partnership on WhatsApp (+254 740 692 214)" button. 
 Keep the design clean, responsive on mobile, and consistent with our Navy (#0B192C) & Gold (#D4AF37) theme. 
 Add a dedicated "Builder Toolkits (Templates)" section and top-navigation link (/toolkits) on BuildSmart Kenya so homeowners, diaspora builders, and contractors can buy and download self-serve 2026 Kenyan construction spreadsheets and checklists 24/7 via Paystack M-Pesa/Card: 
 8.	Navy & Gold Storefront Header: 
@@ -192,7 +192,7 @@ o	Right Card (Featured Gold Border — KSh 1,000): "Unlock Exact Hardware Shoppi
 5. Dynamic URL Co-Branding (?partner=...) & #owner Link Generator
 •	Read & Persist ?partner= From the URL: On initial load, check URLSearchParams for ?partner= (and ?shop= as an alias), decode spaces/plus signs cleanly, and persist partnerName in React state and sessionStorage. 
 •	Display Co-Branded Banner & Stamp Outputs: Show a Navy & Gold badge "Official Building Budget Desk • [partnerName] × BuildSmart Kenya" (with a subtle "Clear" link), display [partnerName] on the Branded Quote Preview, printable PDF, WhatsApp summary, and pass partner: partnerName to our Apps Script /exec webhook and Firestore quotes collection. 
-•	Partner Link Generator in #owner Dispatch Desk: Add a compact "Generate Co-Branded Partner Link" tool where I can type any organization name and copy https://buildsmartkenya254.netlify.app/?partner=... or open a pre-filled WhatsApp message. 
+•	Partner Link Generator in #owner Dispatch Desk: Add a compact "Generate Co-Branded Partner Link" tool where I can type any organization name and copy https://buildsmartkenya26.netlify.app/?partner=... or open a pre-filled WhatsApp message. 
 6. Institutional Partners Page (/partners) & Draughtsmen White-Label Flow
 Add a dedicated "Partners (SACCOs & Land)" route (/partners and accessible from the top navigation alongside Home, Shops, and Contractors): 
 •	Navy & Gold Institutional Hero: Headline "Co-Branded Construction Budget Desk for Land Companies, SACCOs & Investment Chamas" with CTA "Get Your Free Co-Branded Link ↓" and "Preview Live Demo (?partner=Demo%20SACCO)". 
