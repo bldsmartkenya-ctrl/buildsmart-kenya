@@ -39,7 +39,7 @@ export const BRAND_CONFIG: BrandConfig = {
   whatsappNumber: '254740692214',
   whatsappDisplay: '+254 740 692 214',
   whatsappBaseUrl: 'https://wa.me/254740692214',
-  siteUrl: 'https://buildsmartkenya26.netlify.app',
+  siteUrl: 'https://buildsmart-kenya.pages.dev',
   defaultCurrency: {
     code: 'KES',
     symbol: 'KSh',
