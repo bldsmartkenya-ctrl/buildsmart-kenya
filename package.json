@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "start": "node server.ts",
+   "start": "tsx server.ts",
     "build": "vite build",
     "test": "vitest run src/utils/quoteCalculator.test.ts",
     "preview": "vite preview",
@@ -27,6 +27,7 @@
     "react-is": "^19.3.1",
     "recharts": "^3.11.3",
     "vite": "^8.3.0"
+    "tsx": "^4.21.0"
   },
   "devDependencies": {
     "@firebase/eslint-plugin-security-rules": "^0.0.2",
@@ -38,8 +39,7 @@
     "esbuild": "^0.25.0",
     "eslint": "^10.16.0",
     "tailwindcss": "^4.3.3",
-    "tsx": "^4.21.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
   }
 }
